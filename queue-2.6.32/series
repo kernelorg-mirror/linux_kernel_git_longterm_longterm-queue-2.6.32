@@ -1,2 +1,6 @@
 tty-fix-error-return-from-tty_ldisc_open.patch
 x86-hotplug-use-mwait-to-offline-a-processor-fix-the-legacy-case.patch
+fuse-verify-ioctl-retries.patch
+fuse-fix-ioctl-when-server-is-32bit.patch
+alsa-hda-use-model-lg-quirk-for-lg-p1-express-to-enable-playback-and-capture.patch
+drm-kms-remove-spaces-from-connector-names-v2.patch
