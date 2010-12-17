@@ -1,0 +1,31 @@
+From ben@decadent.org.uk  Fri Dec 17 11:24:26 2010
+From: Ben Hutchings <ben@decadent.org.uk>
+Date: Sat, 11 Dec 2010 05:51:39 +0000
+Subject: TTY: Fix error return from tty_ldisc_open()
+To: stable@kernel.org
+Cc: Jiri Slaby <jslaby@suse.cz>, Alan Cox <alan@linux.intel.com>
+Message-ID: <1292046699.3136.27.camel@localhost>
+
+
+The backported version of "TTY: ldisc, fix open flag handling" in
+2.6.32.27 causes tty_ldisc_open() to return 0 on error.  Fix that.
+
+Signed-off-by: Ben Hutchings <ben@decadent.org.uk>
+Cc: Jiri Slaby <jslaby@suse.cz>
+Cc: Alan Cox <alan@linux.intel.com>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+
+---
+ drivers/char/tty_ldisc.c |    1 +
+ 1 file changed, 1 insertion(+)
+
+--- a/drivers/char/tty_ldisc.c
++++ b/drivers/char/tty_ldisc.c
+@@ -451,6 +451,7 @@ static int tty_ldisc_open(struct tty_str
+ 		ret = ld->ops->open(tty);
+ 		if (ret)
+ 			clear_bit(TTY_LDISC_OPEN, &tty->flags);
++		return ret;
+ 	}
+ 	return 0;
+ }

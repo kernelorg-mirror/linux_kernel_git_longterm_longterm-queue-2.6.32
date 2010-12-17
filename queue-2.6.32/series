@@ -1,0 +1,2 @@
+tty-fix-error-return-from-tty_ldisc_open.patch
+x86-hotplug-use-mwait-to-offline-a-processor-fix-the-legacy-case.patch
