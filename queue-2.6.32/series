@@ -15,3 +15,5 @@ hwmon-adm1026-fix-setting-fan_div.patch
 amd64_edac-fix-interleaving-check.patch
 ib-uverbs-handle-large-number-of-entries-in-poll-cq.patch
 pm-hibernate-fix-pm_post_-notification-with-user-space-suspend.patch
+acpica-fix-scope-op-in-module-level-code.patch
+acpi-ec-add-another-dmi-match-entry-for-msi-hardware.patch
