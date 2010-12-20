@@ -4,3 +4,14 @@ fuse-verify-ioctl-retries.patch
 fuse-fix-ioctl-when-server-is-32bit.patch
 alsa-hda-use-model-lg-quirk-for-lg-p1-express-to-enable-playback-and-capture.patch
 drm-kms-remove-spaces-from-connector-names-v2.patch
+nohz-fix-printk_needs_cpu-return-value-on-offline-cpus.patch
+nohz-fix-get_next_timer_interrupt-vs-cpu-hotplug.patch
+nfs-fix-panic-after-nfs_umount.patch
+nfsd-fix-possible-bug_on-firing-in-set_change_info.patch
+nfs-fix-fcntl-f_getlk-not-reporting-some-conflicts.patch
+sunrpc-prevent-use-after-free-on-clearing-xpt_busy.patch
+hwmon-adm1026-allow-1-as-a-valid-divider-value.patch
+hwmon-adm1026-fix-setting-fan_div.patch
+amd64_edac-fix-interleaving-check.patch
+ib-uverbs-handle-large-number-of-entries-in-poll-cq.patch
+pm-hibernate-fix-pm_post_-notification-with-user-space-suspend.patch
