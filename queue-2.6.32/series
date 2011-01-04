@@ -42,3 +42,8 @@ p54usb-new-usb-id-for-gemtek-wubi-100gw.patch
 sound-prevent-buffer-overflow-in-oss-load_mixer_volumes.patch
 mv_xor-fix-race-in-tasklet-function.patch
 ima-fix-add-lsm-rule-bug.patch
+alsa-hda-use-lpib-for-dell-latitude-131l.patch
+alsa-hda-use-lpib-quirk-for-dell-inspiron-m101z-1120.patch
+block-deprecate-queue_flag_cluster-and-use-queue_limits-instead.patch
+sctp-fix-a-race-between-icmp-protocol-unreachable-and-connect.patch
+posix-cpu-timers-workaround-to-suppress-the-problems-with-mt-exec.patch
