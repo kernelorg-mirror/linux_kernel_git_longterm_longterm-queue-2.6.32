@@ -39,3 +39,6 @@ usb-ftdi_sio-add-d.o.tec-pid.patch
 usb-usb-storage-unusual_devs-entry-for-the-samsung-yp-cp3.patch
 p54usb-add-5-more-usbids.patch
 p54usb-new-usb-id-for-gemtek-wubi-100gw.patch
+sound-prevent-buffer-overflow-in-oss-load_mixer_volumes.patch
+mv_xor-fix-race-in-tasklet-function.patch
+ima-fix-add-lsm-rule-bug.patch
