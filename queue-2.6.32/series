@@ -34,3 +34,8 @@ bfa-fix-system-crash-when-reading-sysfs-fc_host-statistics.patch
 igb-only-use-vlan_gro_receive-if-vlans-are-registered.patch
 net-release-dst-entry-while-cache-hot-for-gso-case-too.patch
 install_special_mapping-skips-security_file_mmap-check.patch
+usb-misc-uss720.c-add-another-vendor-product-id.patch
+usb-ftdi_sio-add-d.o.tec-pid.patch
+usb-usb-storage-unusual_devs-entry-for-the-samsung-yp-cp3.patch
+p54usb-add-5-more-usbids.patch
+p54usb-new-usb-id-for-gemtek-wubi-100gw.patch
