@@ -1,7 +1,7 @@
 From 320718ee074acce5ffced6506cb51af1388942aa Mon Sep 17 00:00:00 2001
 From: Anton Blanchard <anton@samba.org>
 Date: Tue, 6 Apr 2010 21:42:38 +1000
-Subject: hvc_console: Fix race between hvc_close and hvc_remove
+Subject: hvc_console: Fix race between hvc_close and hvc_remove, again
 
 From: Anton Blanchard <anton@samba.org>
 
