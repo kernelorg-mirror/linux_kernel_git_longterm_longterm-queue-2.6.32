@@ -2,3 +2,4 @@ staging-usbip-remove-double-giveback-of-urb.patch
 usb-ehci-aspm-quirk-of-isoc-on-amd-sb800.patch
 rt2x00-add-device-id-for-windy31-usb-device.patch
 alsa-snd-usb-us122l-fix-missing-null-checks.patch
+hwmon-via686a-initialize-fan_div-values.patch
