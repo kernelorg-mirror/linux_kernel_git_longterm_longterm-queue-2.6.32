@@ -3,3 +3,6 @@ usb-ehci-aspm-quirk-of-isoc-on-amd-sb800.patch
 rt2x00-add-device-id-for-windy31-usb-device.patch
 alsa-snd-usb-us122l-fix-missing-null-checks.patch
 hwmon-via686a-initialize-fan_div-values.patch
+usb-serial-handle-data-carrier-detect-changes.patch
+usb-cp210x-add-two-device-ids.patch
+usb-cp210x-removed-incorrect-device-id.patch
