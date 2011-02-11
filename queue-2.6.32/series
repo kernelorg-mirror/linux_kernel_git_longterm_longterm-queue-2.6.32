@@ -27,3 +27,5 @@ staging-comedi-ni_labpc-use-shared-irq-for-pcmcia-card.patch
 staging-hv-fix-sysfs-symlink-on-hv-block-device.patch
 staging-hv-enable-sending-garp-packet-after-live-migration.patch
 hvc_iucv-allocate-memory-buffers-for-iucv-in-zone-dma.patch
+iwlagn-enable-only-rfkill-interrupt-when-device-is-down.patch
+ath9k-fix-bug-in-delimiter-padding-computation.patch
