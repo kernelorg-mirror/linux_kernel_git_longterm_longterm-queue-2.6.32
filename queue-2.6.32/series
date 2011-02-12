@@ -37,7 +37,6 @@ mpt2sas-correct-resizing-calculation-for-max_queue_depth.patch
 mpt2sas-kernel-panic-during-large-topology-discovery.patch
 radio-aimslab.c-fix-gcc-4.5-bug.patch
 em28xx-fix-audio-input-for-terratec-grabby.patch
-alsa-hda-create-mixers-on-alc887.patch
 alsa-au88x0-limit-number-of-channels-to-fix-oops-via-oss-emu.patch
 alsa-hda-fix-dmesg-output-of-hdmi-supported-bits.patch
 alsa-hda-fix-memory-leaks-in-conexant-jack-arrays.patch
