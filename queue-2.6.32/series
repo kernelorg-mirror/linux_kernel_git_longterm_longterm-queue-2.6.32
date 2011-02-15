@@ -60,3 +60,4 @@ x86-mtrr-avoid-mtrr-reprogramming-on-bp-during-boot-on-up-platforms.patch
 fix-jiffy-calculations-in-calibrate_delay_direct-to-handle-overflow.patch
 usb-serial-pl2303-hybrid-reader-uniform-hcr331.patch
 drivers-update-to-pl2303-usb-serial-to-support-motorola-cables.patch
+klist-fix-object-alignment-on-64-bit.patch
