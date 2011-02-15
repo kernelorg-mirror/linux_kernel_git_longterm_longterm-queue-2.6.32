@@ -48,3 +48,4 @@ asoc-blackfin-ac97-fix-build-error-after-multi-component-update.patch
 nfs-fix-kernel-bug-at-fs-aio.c-554.patch
 rtc-cmos-fix-suspend-resume.patch
 iwlagn-re-enable-rf_kill-interrupt-when-down.patch
+rapidio-fix-hang-on-rapidio-doorbell-queue-full-condition.patch
