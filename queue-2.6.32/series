@@ -47,3 +47,4 @@ asoc-wm8990-msleep-takes-milliseconds-not-jiffies.patch
 asoc-blackfin-ac97-fix-build-error-after-multi-component-update.patch
 nfs-fix-kernel-bug-at-fs-aio.c-554.patch
 rtc-cmos-fix-suspend-resume.patch
+iwlagn-re-enable-rf_kill-interrupt-when-down.patch
