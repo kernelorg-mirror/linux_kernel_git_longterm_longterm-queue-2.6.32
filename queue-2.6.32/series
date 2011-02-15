@@ -45,3 +45,5 @@ input-bcm5974-add-support-for-macbookair3.patch
 alsa-hrtimer-handle-delayed-timer-interrupts.patch
 asoc-wm8990-msleep-takes-milliseconds-not-jiffies.patch
 asoc-blackfin-ac97-fix-build-error-after-multi-component-update.patch
+nfs-fix-kernel-bug-at-fs-aio.c-554.patch
+rtc-cmos-fix-suspend-resume.patch
