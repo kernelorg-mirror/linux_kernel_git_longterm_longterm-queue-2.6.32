@@ -65,3 +65,9 @@ powerpc-fix-some-6xx-7xxx-cpu-setup-functions.patch
 parisc-remove-broken-line-wrapping-handling-pdc_iodc_print.patch
 kernel-smp.c-fix-smp_call_function_many-smp-race.patch
 hostap_cs-fix-sleeping-function-called-from-invalid-context.patch
+md-fix-regression-with-re-adding-devices-to-arrays-with-no-metadata.patch
+pata_mpc52xx-inherit-from-ata_bmdma_port_ops.patch
+tpm-long-default-timeout-fix.patch
+tpm_tis-use-timeouts-returned-from-tpm.patch
+selinux-define-permissions-for-dcb-netlink-messages.patch
+selinux-do-not-compute-transition-labels-on-mountpoint-labeled-filesystems.patch
