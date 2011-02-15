@@ -111,3 +111,5 @@ usb-realloc-xhci-structures-after-a-hub-is-verified.patch
 0026-sched-Fix-volanomark-performance-regression.patch
 0027-sched-Fix-idle-balancing.patch
 0028-sched-Fix-wake_affine-vs-RT-tasks.patch
+sched-remove-some-dead-code.patch
+kernel-user.c-add-lock-release-annotation-on-free_user.patch

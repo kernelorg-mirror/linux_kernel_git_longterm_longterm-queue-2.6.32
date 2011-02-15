@@ -1,0 +1,39 @@
+From efault@gmx.de  Tue Feb 15 14:39:20 2011
+From: Dan Carpenter <error27@gmail.com>
+Date: Fri, 11 Feb 2011 07:04:45 +0100
+Subject: sched: Remove  some dead code
+To: Dhaval Giani <dhaval.giani@gmail.com>
+Cc: LKML <linux-kernel@vger.kernel.org>, Peter Zijlstra <a.p.zijlstra@chello.nl>, Ingo Molnar <mingo@elte.hu>, Greg Kroah-Hartman <gregkh@suse.de>
+Message-ID: <1297404285.7865.21.camel@marge.simson.net>
+
+
+From: Dan Carpenter <error27@gmail.com>
+
+commit 618765801ebc271fe0ba3eca99fcfd62a1f786e1 upstream.
+
+This was left over from "7c9414385e sched: Remove USER_SCHED"
+
+Signed-off-by: Dan Carpenter <error27@gmail.com>
+Acked-by: Dhaval Giani <dhaval.giani@gmail.com>
+Cc: Kay Sievers <kay.sievers@vrfy.org>
+Cc: Greg Kroah-Hartman <gregkh@suse.de>
+LKML-Reference: <20100315082148.GD18181@bicker>
+Signed-off-by: Ingo Molnar <mingo@elte.hu>
+Signed-off-by: Mike Galbraith <efault@gmx.de>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+
+---
+ kernel/user.c |    2 --
+ 1 file changed, 2 deletions(-)
+
+--- a/kernel/user.c
++++ b/kernel/user.c
+@@ -170,8 +170,6 @@ struct user_struct *alloc_uid(struct use
+ 
+ 	return up;
+ 
+-	put_user_ns(new->user_ns);
+-	kmem_cache_free(uid_cachep, new);
+ out_unlock:
+ 	return NULL;
+ }
