@@ -5,3 +5,11 @@ sctp-fix-out-of-bounds-reading-in-sctp_asoc_get_hmac.patch
 ocfs2_connection_find-returns-pointer-to-bad-structure.patch
 fix-pktcdvd-ioctl-dev_minor-range-check.patch
 filter-make-sure-filters-dont-read-uninitialized-memory.patch
+x25-decrement-netdev-reference-counts-on-unload.patch
+x86-hpet-disable-per-cpu-hpet-timer-if-arat-is-supported.patch
+ohci-work-around-for-nvidia-shutdown-problem.patch
+x86-pvclock-zero-last_value-on-resume.patch
+av7110-check-for-negative-array-offset.patch
+cred-fix-get_task_cred-and-task_state-to-not-resurrect-dead-credentials.patch
+bonding-vlan-avoid-mangled-nas-on-slaves-without-vlan-tag-insertion.patch
+cred-fix-kernel-panic-upon-security_file_alloc-failure.patch
