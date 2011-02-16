@@ -1,0 +1,30 @@
+From 22963a37b3437a25812cc856afa5a84ad4a3f541 Mon Sep 17 00:00:00 2001
+From: Brian King <brking@linux.vnet.ibm.com>
+Date: Fri, 19 Feb 2010 10:08:31 -0600
+Subject: [SCSI] scsi_dh_alua: Add IBM Power Virtual SCSI ALUA device to dev list
+
+From: Brian King <brking@linux.vnet.ibm.com>
+
+commit 22963a37b3437a25812cc856afa5a84ad4a3f541 upstream.
+
+Adds IBM Power Virtual SCSI ALUA devices to the ALUA device handler.
+
+Signed-off-by: Brian King <brking@linux.vnet.ibm.com>
+Signed-off-by: James Bottomley <James.Bottomley@suse.de>
+Cc: maximilian attems <max@stro.at>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+
+---
+ drivers/scsi/device_handler/scsi_dh_alua.c |    1 +
+ 1 file changed, 1 insertion(+)
+
+--- a/drivers/scsi/device_handler/scsi_dh_alua.c
++++ b/drivers/scsi/device_handler/scsi_dh_alua.c
+@@ -702,6 +702,7 @@ static const struct scsi_dh_devlist alua
+ 	{"Pillar", "Axiom" },
+ 	{"Intel", "Multi-Flex"},
+ 	{"NETAPP", "LUN"},
++	{"AIX", "NVDISK"},
+ 	{NULL, NULL}
+ };
+ 

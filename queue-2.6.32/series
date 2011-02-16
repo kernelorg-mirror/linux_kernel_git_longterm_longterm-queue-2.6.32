@@ -13,3 +13,17 @@ av7110-check-for-negative-array-offset.patch
 cred-fix-get_task_cred-and-task_state-to-not-resurrect-dead-credentials.patch
 bonding-vlan-avoid-mangled-nas-on-slaves-without-vlan-tag-insertion.patch
 cred-fix-kernel-panic-upon-security_file_alloc-failure.patch
+cred-fix-bug-upon-security_cred_alloc_blank-failure.patch
+cred-fix-memory-and-refcount-leaks-upon-security_prepare_creds-failure.patch
+sendfile-check-f_op.splice_write-rather-than-f_op.sendpage.patch
+nfs-fix-the-return-value-of-nfs_file_fsync.patch
+isdn-hisax-replace-the-bogus-access-to-irq-stats.patch
+ixgbe-add-support-for-82599-based-express-module-x520-p2.patch
+ixgbe-prevent-speculative-processing-of-descriptors-before-ready.patch
+scsi_dh_alua-add-netapp-to-dev-list.patch
+scsi_dh_alua-add-ibm-power-virtual-scsi-alua-device-to-dev-list.patch
+dm-raid1-fail-writes-if-errors-are-not-handled-and-log-fails.patch
+gfs2-fix-bmap-allocation-corner-case-bug.patch
+dm-raid1-fix-null-pointer-dereference-in-suspend.patch
+sunrpc-cache-fix-module-refcnt-leak-in-a-failure-path.patch
+be2net-maintain-tx-and-rx-counters-in-driver.patch

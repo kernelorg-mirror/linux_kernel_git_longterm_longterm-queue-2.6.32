@@ -1,0 +1,31 @@
+From cd4a8814d44672bd2c8f04a472121bfbe193809c Mon Sep 17 00:00:00 2001
+From: Mike Christie <michaelc@cs.wisc.edu>
+Date: Thu, 18 Feb 2010 17:32:03 -0600
+Subject: [SCSI] scsi_dh_alua: add netapp to dev list
+
+From: Mike Christie <michaelc@cs.wisc.edu>
+
+commit cd4a8814d44672bd2c8f04a472121bfbe193809c upstream.
+
+Newer Netapp target software supports ALUA, so
+this patch adds them to the scsi_dev_alua dev list.
+
+Signed-off-by: Mike Christie <michaelc@cs.wisc.edu>
+Signed-off-by: James Bottomley <James.Bottomley@suse.de>
+Cc: maximilian attems <max@stro.at>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+
+---
+ drivers/scsi/device_handler/scsi_dh_alua.c |    1 +
+ 1 file changed, 1 insertion(+)
+
+--- a/drivers/scsi/device_handler/scsi_dh_alua.c
++++ b/drivers/scsi/device_handler/scsi_dh_alua.c
+@@ -701,6 +701,7 @@ static const struct scsi_dh_devlist alua
+ 	{"IBM", "2145" },
+ 	{"Pillar", "Axiom" },
+ 	{"Intel", "Multi-Flex"},
++	{"NETAPP", "LUN"},
+ 	{NULL, NULL}
+ };
+ 

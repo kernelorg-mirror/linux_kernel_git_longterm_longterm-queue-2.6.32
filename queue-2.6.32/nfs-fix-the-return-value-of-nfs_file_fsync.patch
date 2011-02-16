@@ -1,0 +1,33 @@
+From 0702099bd86c33c2dcdbd3963433a61f3f503901 Mon Sep 17 00:00:00 2001
+From: J. R. Okajima <hooanon05@yahoo.co.jp>
+Date: Wed, 11 Aug 2010 13:10:16 -0400
+Subject: NFS: fix the return value of nfs_file_fsync()
+
+From: J. R. Okajima <hooanon05@yahoo.co.jp>
+
+commit 0702099bd86c33c2dcdbd3963433a61f3f503901 upstream.
+
+By the commit af7fa16 2010-08-03 NFS: Fix up the fsync code
+close(2) became returning the non-zero value even if it went well.
+nfs_file_fsync() should return 0 when "status" is positive.
+
+Signed-off-by: J. R. Okajima <hooanon05@yahoo.co.jp>
+Signed-off-by: Trond Myklebust <Trond.Myklebust@netapp.com>
+Signed-off-by: Tim Gardner <tim.gardner@canonical.com>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+
+---
+ fs/nfs/file.c |    2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+--- a/fs/nfs/file.c
++++ b/fs/nfs/file.c
+@@ -220,7 +220,7 @@ static int nfs_do_fsync(struct nfs_open_
+ 	have_error |= test_bit(NFS_CONTEXT_ERROR_WRITE, &ctx->flags);
+ 	if (have_error)
+ 		ret = xchg(&ctx->error, 0);
+-	if (!ret)
++	if (!ret && status < 0)
+ 		ret = status;
+ 	return ret;
+ }
