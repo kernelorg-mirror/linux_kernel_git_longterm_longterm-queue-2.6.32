@@ -30,3 +30,8 @@ be2net-maintain-tx-and-rx-counters-in-driver.patch
 tcp-increase-tcp_maxseg-socket-option-minimum.patch
 tcp-make-tcp_maxseg-minimum-more-correct.patch
 nfsd-correctly-handle-return-value-from-nfsd_map_name_to_.patch
+xfs-always-use-iget-in-bulkstat.patch
+xfs-validate-untrusted-inode-numbers-during-lookup.patch
+xfs-rename-xfs_iget_bulkstat-to-xfs_iget_untrusted.patch
+xfs-remove-block-number-from-inode-lookup-code.patch
+xfs-fix-untrusted-inode-number-lookup.patch
