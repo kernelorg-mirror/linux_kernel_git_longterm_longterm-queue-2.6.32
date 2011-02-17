@@ -27,3 +27,5 @@ gfs2-fix-bmap-allocation-corner-case-bug.patch
 dm-raid1-fix-null-pointer-dereference-in-suspend.patch
 sunrpc-cache-fix-module-refcnt-leak-in-a-failure-path.patch
 be2net-maintain-tx-and-rx-counters-in-driver.patch
+tcp-increase-tcp_maxseg-socket-option-minimum.patch
+tcp-make-tcp_maxseg-minimum-more-correct.patch
