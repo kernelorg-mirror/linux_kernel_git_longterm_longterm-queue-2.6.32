@@ -36,3 +36,5 @@ xfs-rename-xfs_iget_bulkstat-to-xfs_iget_untrusted.patch
 xfs-remove-block-number-from-inode-lookup-code.patch
 xfs-fix-untrusted-inode-number-lookup.patch
 s390-remove-task_show_regs.patch
+pm-hibernate-return-error-code-when-alloc_image_page-fails.patch
+fs-partitions-validate-map_count-in-mac-partition-tables.patch
