@@ -40,3 +40,4 @@ pm-hibernate-return-error-code-when-alloc_image_page-fails.patch
 fs-partitions-validate-map_count-in-mac-partition-tables.patch
 alsa-hda-add-position_fix-quirk-for-an-asus-device.patch
 alsa-caiaq-fix-possible-string-buffer-overflow.patch
+radio-aimslab.c-needs-include-linux-delay.h.patch
