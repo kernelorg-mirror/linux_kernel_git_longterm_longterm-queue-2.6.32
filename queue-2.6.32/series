@@ -41,3 +41,10 @@ fs-partitions-validate-map_count-in-mac-partition-tables.patch
 alsa-hda-add-position_fix-quirk-for-an-asus-device.patch
 alsa-caiaq-fix-possible-string-buffer-overflow.patch
 radio-aimslab.c-needs-include-linux-delay.h.patch
+arm-ensure-predictable-endian-state-on-signal-handler-entry.patch
+acer-wmi-fix-capitalisation-of-guid.patch
+ecryptfs-copy-up-lower-inode-attrs-in-getattr.patch
+platform-x86-acer-wmi-world-writable-sysfs-threeg-file.patch
+platform-x86-asus_acpi-world-writable-procfs-files.patch
+platform-x86-tc1100-wmi-world-writable-sysfs-wireless-and-jogdial-files.patch
+genirq-disable-the-shirq_debug-call-in-request_threaded_irq-for-now.patch
