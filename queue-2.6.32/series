@@ -58,3 +58,12 @@ staging-usbip-vhci-update-reference-count-for-usb_device.patch
 staging-usbip-vhci-give-back-urbs-from-in-flight-unlink-requests.patch
 staging-usbip-vhci-refuse-to-enqueue-for-dead-connections.patch
 staging-usbip-vhci-use-urb-dev-portnum-to-find-port.patch
+epoll-prevent-creating-circular-epoll-structures.patch
+swiotlb-fix-wrong-panic.patch
+ldm-corrupted-partition-table-can-cause-kernel-oops.patch
+md-correctly-handle-probe-of-an-mdp-device.patch
+x86-quirk-fix-polarity-for-irq0-pin2-override-on-sb800-systems.patch
+xhci-avoid-bug-in-interrupt-context.patch
+xhci-clarify-some-expressions-in-the-trb-math.patch
+xhci-fix-errors-in-the-running-total-calculations-in-the-trb-math.patch
+xhci-fix-an-error-in-count_sg_trbs_needed.patch
