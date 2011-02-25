@@ -48,3 +48,9 @@ platform-x86-acer-wmi-world-writable-sysfs-threeg-file.patch
 platform-x86-asus_acpi-world-writable-procfs-files.patch
 platform-x86-tc1100-wmi-world-writable-sysfs-wireless-and-jogdial-files.patch
 genirq-disable-the-shirq_debug-call-in-request_threaded_irq-for-now.patch
+usb-musb-omap2430-fix-kernel-panic-on-reboot.patch
+usb-add-quirks-entry-for-keytouch-qwerty-panel.patch
+usb-add-samsung-sgh-i500-android-modem-id-switch-to-visor-driver.patch
+usb-add-quirk-for-samsung-android-phone-modem.patch
+p54pci-update-receive-dma-buffers-before-and-after-processing.patch
+sierra-add-new-id-for-airprime-sierra-usb-ip-modem.patch
