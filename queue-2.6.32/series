@@ -54,3 +54,7 @@ usb-add-samsung-sgh-i500-android-modem-id-switch-to-visor-driver.patch
 usb-add-quirk-for-samsung-android-phone-modem.patch
 p54pci-update-receive-dma-buffers-before-and-after-processing.patch
 sierra-add-new-id-for-airprime-sierra-usb-ip-modem.patch
+staging-usbip-vhci-update-reference-count-for-usb_device.patch
+staging-usbip-vhci-give-back-urbs-from-in-flight-unlink-requests.patch
+staging-usbip-vhci-refuse-to-enqueue-for-dead-connections.patch
+staging-usbip-vhci-use-urb-dev-portnum-to-find-port.patch
