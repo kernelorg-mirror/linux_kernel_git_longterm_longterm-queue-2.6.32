@@ -67,3 +67,4 @@ xhci-avoid-bug-in-interrupt-context.patch
 xhci-clarify-some-expressions-in-the-trb-math.patch
 xhci-fix-errors-in-the-running-total-calculations-in-the-trb-math.patch
 xhci-fix-an-error-in-count_sg_trbs_needed.patch
+x25-do-not-reference-freed-memory.patch
