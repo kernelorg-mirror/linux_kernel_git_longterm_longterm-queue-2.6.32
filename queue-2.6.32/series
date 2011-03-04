@@ -5,3 +5,7 @@ x86-use-u32-instead-of-long-to-set-reset-vector-back-to-0.patch
 fuse-fix-hang-of-single-threaded-fuseblk-filesystem.patch
 clockevents-prevent-oneshot-mode-when-broadcast-device-is-periodic.patch
 ext2-fix-link-count-corruption-under-heavy-link-rename-load.patch
+sctp-fix-oops-when-sending-queued-asconf-chunks.patch
+virtio-set-pci-bus-master-enable-bit.patch
+netxen-fix-set-mac-addr.patch
+hid-add-support-for-acan-fg-8100-barcode-reader.patch
