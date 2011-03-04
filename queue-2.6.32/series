@@ -9,3 +9,7 @@ sctp-fix-oops-when-sending-queued-asconf-chunks.patch
 virtio-set-pci-bus-master-enable-bit.patch
 netxen-fix-set-mac-addr.patch
 hid-add-support-for-acan-fg-8100-barcode-reader.patch
+p54usb-add-senao-nub-350-usbid.patch
+dccp-fix-oops-on-reset-after-close.patch
+e1000e-disable-broken-phy-wakeup-for-ich10-loms-use-mac-wakeup-instead.patch
+r8169-disable-aspm.patch
