@@ -13,3 +13,6 @@ p54usb-add-senao-nub-350-usbid.patch
 dccp-fix-oops-on-reset-after-close.patch
 e1000e-disable-broken-phy-wakeup-for-ich10-loms-use-mac-wakeup-instead.patch
 r8169-disable-aspm.patch
+usb-iowarrior-don-t-trust-report_size-for-buffer-size.patch
+arp_notify-unconditionally-send-gratuitous-arp-for-netdev_notify_peers.patch
+cifs-fix-oplock-break-handling-try-2.patch
