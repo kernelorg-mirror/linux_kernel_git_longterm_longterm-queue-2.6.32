@@ -13,9 +13,6 @@ the oplock level held by the client in this time. As we only can have
 level II oplock or no oplock in the case of oplock break, we should be
 aware only about clientCanCacheRead field in cifsInodeInfo structure.
 
-Also fix bug connected with wrong interpretation of OplockLevel field
-during oplock break notification processing.
-
 Signed-off-by: Pavel Shilovsky <piastryyy@gmail.com>
 Signed-off-by: Steve French <sfrench@us.ibm.com>
 Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
