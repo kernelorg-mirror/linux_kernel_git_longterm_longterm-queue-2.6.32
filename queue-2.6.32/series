@@ -1,2 +1,13 @@
 cpuset-add-a-missing-unlock-in-cpuset_write_resmask.patch
 keyboard-integer-underflow-bug.patch
+rxrpc-fix-v1-keys.patch
+ixgbe-fix-for-82599-erratum-on-header-splitting.patch
+mm-fix-possible-cause-of-a-page_mapped-bug.patch
+powerpc-kdump-cpus-assume-the-context-of-the-oopsing-cpu.patch
+powerpc-kdump-use-chip-shutdown-to-disable-irqs.patch
+powerpc-use-more-accurate-limit-for-first-segment-memory-allocations.patch
+powerpc-pseries-add-hcall-to-read-4-ptes-at-a-time-in-real-mode.patch
+powerpc-kexec-speedup-kexec-hash-pte-tear-down.patch
+powerpc-crashdump-do-not-fail-on-null-pointer-dereferencing.patch
+powerpc-kexec-fix-orphaned-offline-cpus-across-kexec.patch
+netfilter-nf_log-avoid-oops-in-un-bind-with-invalid-nfproto-values.patch
