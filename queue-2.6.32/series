@@ -11,3 +11,4 @@ powerpc-kexec-speedup-kexec-hash-pte-tear-down.patch
 powerpc-crashdump-do-not-fail-on-null-pointer-dereferencing.patch
 powerpc-kexec-fix-orphaned-offline-cpus-across-kexec.patch
 netfilter-nf_log-avoid-oops-in-un-bind-with-invalid-nfproto-values.patch
+nfsd-wrong-index-used-in-inner-loop.patch
