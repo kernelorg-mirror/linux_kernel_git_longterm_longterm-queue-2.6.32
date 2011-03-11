@@ -14,3 +14,4 @@ netfilter-nf_log-avoid-oops-in-un-bind-with-invalid-nfproto-values.patch
 nfsd-wrong-index-used-in-inner-loop.patch
 r8169-use-rxfifo-overflow-workaround-for-8168c-chipset.patch
 staging-comedi-jr3_pci-don-t-ioremap-too-much-space.-check-result.patch
+net-don-t-allow-cap_net_admin-to-load-non-netdev-kernel-modules.patch
