@@ -1,4 +1,6 @@
 hwmon-f71882fg-set-platform-drvdata-to-null-later.patch
 mtd-jedec_probe-change-variable-name-from-cfi_p-to-cfi.patch
-mtd-jedec_probe-initialise-make-sector-erase-command-variable.patch
 mtd-add-platform-prefix-for-platform-modalias.patch
+libata-no-special-completion-processing-for-eh-commands.patch
+mips-mtx-1-make-au1000_eth-probe-all-phy-addresses.patch
+x86-mm-handle-mm_fault_error-in-kernel-space.patch
