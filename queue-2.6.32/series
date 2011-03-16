@@ -7,3 +7,9 @@ x86-mm-handle-mm_fault_error-in-kernel-space.patch
 ftrace-fix-memory-leak-with-function-graph-and-cpu-hotplug.patch
 x86-fix-panic-when-handling-mem-invalid-param.patch
 x86-emit-mem-nopentium-ignored-warning-when-not-supported.patch
+ahci-ahci-and-raid-mode-sata-patch-for-intel-patsburg-deviceids.patch
+ahci-ahci-mode-sata-patch-for-intel-dh89xxcc-deviceids.patch
+ahci-ahci-mode-sata-patch-for-intel-patsburg-sata-raid-controller.patch
+rdma-cma-fix-crash-in-request-handlers.patch
+ib-cm-bump-reference-count-on-cm_id-before-invoking-callback.patch
+x86-quirk-fix-sb600-revision-check.patch
