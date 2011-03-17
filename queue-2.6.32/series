@@ -13,3 +13,7 @@ ahci-ahci-mode-sata-patch-for-intel-patsburg-sata-raid-controller.patch
 rdma-cma-fix-crash-in-request-handlers.patch
 ib-cm-bump-reference-count-on-cm_id-before-invoking-callback.patch
 x86-quirk-fix-sb600-revision-check.patch
+ath9k_hw-fix-incorrect-macversion-and-macrev-checks.patch
+usb-serial-kobil_sct-fix-potential-tty-null-dereference.patch
+usb-serial-ch341-add-new-id.patch
+xhci-fix-cycle-bit-calculation-during-stall-handling.patch
