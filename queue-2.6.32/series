@@ -34,3 +34,10 @@ call_function_many-add-missing-ordering.patch
 x86-flush-tlb-if-pgd-entry-is-changed-in-i386-pae-mode.patch
 isdn-avoid-calling-tty_ldisc_flush-in-atomic-context.patch
 smp_call_function_many-handle-concurrent-clearing-of-mask.patch
+fix-per-cpu-flag-problem-in-the-cpu-affinity-checkers.patch
+i2c-fix-typo-in-instantiating-devices-document.patch
+mmc-sdio-remember-new-card-rca-when-redetecting-card.patch
+powerpc-kexec-fix-race-in-kexec-shutdown.patch
+powerpc-kdump-fix-race-in-kdump-shutdown.patch
+powerpc-rtas_flash-needs-to-use-rtas_data_buf.patch
+x86-binutils-xen-fix-another-wrong-size-directive.patch
