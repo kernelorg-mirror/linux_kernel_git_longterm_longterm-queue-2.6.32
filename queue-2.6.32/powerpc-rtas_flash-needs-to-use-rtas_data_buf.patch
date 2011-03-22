@@ -29,7 +29,7 @@ data buffer allocated by the kernel for use by rtas.  Since we don't
 use the header struct directly anymore, convert it to a simple pointer.
 
 Reported-By: Anton Blanchard <anton@samba.org>
-Signed-Off-By: Milton Miller <miltonm@bga.com
+Signed-Off-By: Milton Miller <miltonm@bga.com>
 Tested-By: Anton Blanchard <anton@samba.org>
 Signed-off-by: Benjamin Herrenschmidt <benh@kernel.crashing.org>
 Signed-off-by: Kamalesh Babulal <kamalesh@linux.vnet.ibm.com>
