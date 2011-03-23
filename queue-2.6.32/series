@@ -1,3 +1,2 @@
 aio-wake-all-waiters-when-destroying-ctx.patch
 shmem-let-shared-anonymous-be-nonlinear-again.patch
-oom-avoid-deferring-oom-killer-if-exiting-task-is-being-traced.patch
