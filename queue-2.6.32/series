@@ -1,2 +1,7 @@
 aio-wake-all-waiters-when-destroying-ctx.patch
 shmem-let-shared-anonymous-be-nonlinear-again.patch
+pci-hotplug-acpiphp-set-current_state-to-d0-in-register_slot.patch
+xen-set-max_pfn_mapped-to-the-last-pfn-mapped.patch
+x86-cleanup-highmap-after-brk-is-concluded.patch
+pci-return-correct-value-when-writing-to-the-reset-attribute.patch
+prevent-rt_sigqueueinfo-and-rt_tgsigqueueinfo-from-spoofing-the-signal-code.patch
