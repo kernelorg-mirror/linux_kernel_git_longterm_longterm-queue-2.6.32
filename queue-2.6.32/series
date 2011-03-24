@@ -12,3 +12,8 @@ fbcon-bugfix-soft-cursor-detection-in-tile-blitting.patch
 nfsd41-modify-the-members-value-of-nfsd4_op_flags.patch
 nfsd-wrong-index-used-in-inner-loop.patch
 uvcvideo-fix-uvc_fixup_video_ctrl-format-search.patch
+ehci-hcd-bug-fix-don-t-set-a-qh-s-halt-bit.patch
+usb-uss720-fixup-refcount-position.patch
+usb-cdc-acm-fix-memory-corruption-panic.patch
+usb-cdc-acm-fix-potential-null-pointer-dereference.patch
+usb-cdc-acm-fix-potential-null-pointer-dereference-on-disconnect.patch
