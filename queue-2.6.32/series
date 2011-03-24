@@ -17,3 +17,4 @@ usb-uss720-fixup-refcount-position.patch
 usb-cdc-acm-fix-memory-corruption-panic.patch
 usb-cdc-acm-fix-potential-null-pointer-dereference.patch
 usb-cdc-acm-fix-potential-null-pointer-dereference-on-disconnect.patch
+input-xen-kbdfront-advertise-either-absolute-or-relative-coordinates.patch
