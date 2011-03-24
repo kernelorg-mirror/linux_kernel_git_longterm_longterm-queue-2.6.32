@@ -5,3 +5,10 @@ xen-set-max_pfn_mapped-to-the-last-pfn-mapped.patch
 x86-cleanup-highmap-after-brk-is-concluded.patch
 pci-return-correct-value-when-writing-to-the-reset-attribute.patch
 prevent-rt_sigqueueinfo-and-rt_tgsigqueueinfo-from-spoofing-the-signal-code.patch
+ext3-skip-orphan-cleanup-on-rocompat-fs.patch
+procfs-fix-proc-pid-maps-heap-check.patch
+proc-protect-mm-start_code-end_code-in-proc-pid-stat.patch
+fbcon-bugfix-soft-cursor-detection-in-tile-blitting.patch
+nfsd41-modify-the-members-value-of-nfsd4_op_flags.patch
+nfsd-wrong-index-used-in-inner-loop.patch
+uvcvideo-fix-uvc_fixup_video_ctrl-format-search.patch
