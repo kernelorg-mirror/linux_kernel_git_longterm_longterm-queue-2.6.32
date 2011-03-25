@@ -18,3 +18,6 @@ usb-cdc-acm-fix-memory-corruption-panic.patch
 usb-cdc-acm-fix-potential-null-pointer-dereference.patch
 usb-cdc-acm-fix-potential-null-pointer-dereference-on-disconnect.patch
 input-xen-kbdfront-advertise-either-absolute-or-relative-coordinates.patch
+sunrpc-never-reuse-the-socket-port-after-an-xs_close.patch
+fs-call-security_d_instantiate-in-d_obtain_alias-v2.patch
+dcdbas-force-smi-to-happen-when-expected.patch
