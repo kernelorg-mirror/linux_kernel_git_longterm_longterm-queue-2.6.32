@@ -7,3 +7,5 @@ sound-oss-opl3-validate-voice-and-channel-indexes.patch
 mac80211-initialize-sta-last_rx-in-sta_info_alloc.patch
 ses-show-devices-for-enclosures-with-no-page-7.patch
 ses-avoid-kernel-panic-when-lun-0-is-not-mapped.patch
+ecryptfs-unlock-page-in-write_begin-error-path.patch
+ecryptfs-ecryptfs_keyring_auth_tok_for_sig-bug-fix.patch
