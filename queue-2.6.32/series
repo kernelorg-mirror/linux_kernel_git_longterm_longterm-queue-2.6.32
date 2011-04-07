@@ -13,3 +13,4 @@ staging-usbip-bugfixes-related-to-kthread-conversion.patch
 staging-usbip-bugfix-add-number-of-packets-for-isochronous-frames.patch
 staging-usbip-bugfix-for-isochronous-packets-and-optimization.patch
 staging-hv-fix-garp-not-sent-after-quick-migration.patch
+staging-hv-use-sync_bitops-when-interacting-with-the-hypervisor.patch
