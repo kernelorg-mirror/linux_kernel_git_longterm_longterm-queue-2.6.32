@@ -57,3 +57,17 @@ x86-microcode-amd-extend-ucode-size-verification.patch
 powerpc-kexec-add-ifdef-config_ppc_std_mmu_64-to-ppc64-code.patch
 powerpc-fix-default_machine_crash_shutdown-ifdef-botch.patch
 revert-x86-cleanup-highmap-after-brk-is-concluded.patch
+squashfs-handle-corruption-of-directory-structure.patch
+sctp-fix-to-calc-the-init-init-ack-chunk-length-correctly-is-set.patch
+atm-solos-pci-don-t-include-frame-pseudo-header-on-transmit-hex-dump.patch
+net-ax25-fix-information-leak-to-userland.patch
+net-packet-fix-information-leak-to-userland.patch
+ext4-fix-credits-computing-for-indirect-mapped-files.patch
+nfsd-fix-auth_domain-reference-leak-on-nlm-operations.patch
+net-tipc-fix-information-leak-to-userland.patch
+inet_diag-make-sure-we-actually-run-the-same-bytecode-we-audited.patch
+econet-fix-crash-in-aun_incoming.patch
+irda-prevent-integer-underflow-in-irlmp_enumdevices.patch
+can-use-inode-instead-of-kernel-address-for-proc-file.patch
+exec-make-argv-envp-memory-visible-to-oom-killer.patch
+exec-copy-and-paste-the-fixes-into-compat_do_execve-paths.patch
