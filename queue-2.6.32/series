@@ -52,3 +52,8 @@ sound-oss-midi_synth-check-get_user-return-value.patch
 repair-gdbstub-to-match-the-gdbserial-protocol-specification.patch
 gro-reset-dev-pointer-on-reuse.patch
 gro-reset-skb_iif-on-reuse.patch
+x86-amd-ucode-remove-needless-log-messages.patch
+x86-microcode-amd-extend-ucode-size-verification.patch
+powerpc-kexec-add-ifdef-config_ppc_std_mmu_64-to-ppc64-code.patch
+powerpc-fix-default_machine_crash_shutdown-ifdef-botch.patch
+revert-x86-cleanup-highmap-after-brk-is-concluded.patch

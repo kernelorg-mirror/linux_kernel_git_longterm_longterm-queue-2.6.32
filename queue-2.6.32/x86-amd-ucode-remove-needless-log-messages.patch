@@ -1,0 +1,48 @@
+From bp@amd64.org  Mon Apr 11 15:47:36 2011
+From: Andreas Herrmann <herrmann.der.user@googlemail.com>
+Date: Tue, 29 Mar 2011 21:29:53 +0200
+Subject: x86, amd-ucode: Remove needless log messages
+To: stable@kernel.org
+Cc: Greg Kroah-Hartman <greg@kroah.com>, Andreas Herrmann <andreas.herrmann3@amd.com>, Andreas Herrmann <herrmann.der.user@googlemail.com>, Borislav Petkov <borislav.petkov@amd.com>, Boris Ostrovsky <boris.ostrovsky@amd.com>, Ingo Molnar <mingo@elte.hu>
+Message-ID: <1301426994-25875-2-git-send-email-bp@amd64.org>
+
+
+From: Andreas Herrmann <herrmann.der.user@googlemail.com>
+
+Upstream commit: 6e18da75c28b592594fd632cf3e6eb09d3d078de
+
+Signed-off-by: Andreas Herrmann <andreas.herrmann3@amd.com>
+Cc: Borislav Petkov <borislav.petkov@amd.com>
+LKML-Reference: <20091029134742.GD30802@alberich.amd.com>
+Signed-off-by: Ingo Molnar <mingo@elte.hu>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+---
+ arch/x86/kernel/microcode_amd.c |    9 +--------
+ 1 file changed, 1 insertion(+), 8 deletions(-)
+
+--- a/arch/x86/kernel/microcode_amd.c
++++ b/arch/x86/kernel/microcode_amd.c
+@@ -109,12 +109,8 @@ static int get_matching_microcode(int cp
+ 		return 0;
+ 	}
+ 
+-	if (mc_header->processor_rev_id != equiv_cpu_id) {
+-		printk(KERN_ERR	"microcode: CPU%d: patch mismatch "
+-		       "(processor_rev_id: %x, equiv_cpu_id: %x)\n",
+-		       cpu, mc_header->processor_rev_id, equiv_cpu_id);
++	if (mc_header->processor_rev_id != equiv_cpu_id)
+ 		return 0;
+-	}
+ 
+ 	/* ucode might be chipset specific -- currently we don't support this */
+ 	if (mc_header->nb_dev_id || mc_header->sb_dev_id) {
+@@ -185,9 +181,6 @@ get_next_ucode(const u8 *buf, unsigned i
+ 
+ 	total_size = (unsigned long) (section_hdr[4] + (section_hdr[5] << 8));
+ 
+-	printk(KERN_DEBUG "microcode: size %u, total_size %u\n",
+-	       size, total_size);
+-
+ 	if (total_size > size || total_size > UCODE_MAX_SIZE) {
+ 		printk(KERN_ERR "microcode: error: size mismatch\n");
+ 		return NULL;
