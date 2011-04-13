@@ -46,7 +46,6 @@ mfd-ab3100-world-writable-debugfs-_priv-files.patch
 drivers-rtc-rtc-ds1511.c-world-writable-sysfs-nvram-file.patch
 drivers-misc-ep93xx_pwm.c-world-writable-sysfs-files.patch
 econet-4-byte-infoleak-to-the-network.patch
-netfilter-h323-bug-in-parsing-of-asn1-seqof-field.patch
 sound-oss-remove-offset-from-load_patch-callbacks.patch
 sound-oss-midi_synth-check-get_user-return-value.patch
 repair-gdbstub-to-match-the-gdbserial-protocol-specification.patch
