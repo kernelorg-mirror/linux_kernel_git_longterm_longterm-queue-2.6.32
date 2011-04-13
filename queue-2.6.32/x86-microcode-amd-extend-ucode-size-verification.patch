@@ -16,7 +16,7 @@ adjust size checking to the family we're running on. Also, do not
 vzalloc the max size of the ucode but only the actual size that is
 passed on from the firmware loader.
 
-Cc: <stable@kernel.org> # 32.x
+Cc: <stable@kernel.org>
 Signed-off-by: Borislav Petkov <borislav.petkov@amd.com>
 Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
 ---
