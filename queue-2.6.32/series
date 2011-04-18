@@ -5,3 +5,10 @@ net-cdc-phonet-handle-empty-phonet-header.patch
 x86-fix-a-bogus-unwind-annotation-in-lib-semaphore_32.s.patch
 tioca-fix-assignment-from-incompatible-pointer-warnings.patch
 mca.c-fix-cast-from-integer-to-pointer-warning.patch
+ramfs-fix-memleak-on-no-mmu-arch.patch
+maintainers-update-stable-branch-info.patch
+ubifs-fix-oops-when-r-o-file-system-is-fsync-ed.patch
+x86-cpu-amd-errata-checking-framework.patch
+x86-cpu-clean-up-amd-erratum-400-workaround.patch
+x86-amd-set-arat-feature-on-amd-processors.patch
+x86-amd-disable-garttlbwlkerr-when-bios-forgets-it.patch
