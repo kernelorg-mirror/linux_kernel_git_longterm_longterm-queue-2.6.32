@@ -19,7 +19,7 @@ Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
 
 --- a/fs/ubifs/debug.c
 +++ b/fs/ubifs/debug.c
-@@ -2660,19 +2660,19 @@ int dbg_debugfs_init_fs(struct ubifs_inf
+@@ -2691,19 +2691,19 @@ int dbg_debugfs_init_fs(struct ubifs_inf
  	}
  
  	fname = "dump_lprops";
