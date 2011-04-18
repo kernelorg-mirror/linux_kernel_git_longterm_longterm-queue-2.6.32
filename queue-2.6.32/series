@@ -12,3 +12,10 @@ x86-cpu-amd-errata-checking-framework.patch
 x86-cpu-clean-up-amd-erratum-400-workaround.patch
 x86-amd-set-arat-feature-on-amd-processors.patch
 x86-amd-disable-garttlbwlkerr-when-bios-forgets-it.patch
+usb-ftdi_sio-added-ids-for-cti-usb-serial-devices.patch
+usb-ftdi_sio-add-pid-for-oct-dk201-docking-station.patch
+usb-ftdi_sio-add-ids-for-hameg-ho720-and-ho730.patch
+usb-option-add-new-onda-vendor-id-and-product-id-for-onda-mt825up.patch
+usb-option-added-support-for-samsung-gt-b3730-gt-b3710-lte-usb-modem.patch
+next_pidmap-fix-overflow-condition.patch
+proc-do-proper-range-check-on-readdir-offset.patch
