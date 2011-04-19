@@ -19,3 +19,7 @@ usb-option-add-new-onda-vendor-id-and-product-id-for-onda-mt825up.patch
 usb-option-added-support-for-samsung-gt-b3730-gt-b3710-lte-usb-modem.patch
 next_pidmap-fix-overflow-condition.patch
 proc-do-proper-range-check-on-readdir-offset.patch
+usb-ehci-unlink-unused-qhs-when-the-controller-is-stopped.patch
+usb-fix-formatting-of-superspeed-endpoints-in-proc-bus-usb-devices.patch
+usb-xhci-fix-unsafe-macro-definitions.patch
+usb-xhci-fix-math-in-xhci_get_endpoint_interval.patch
