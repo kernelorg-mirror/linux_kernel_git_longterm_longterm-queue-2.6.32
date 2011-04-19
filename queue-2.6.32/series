@@ -23,3 +23,6 @@ usb-ehci-unlink-unused-qhs-when-the-controller-is-stopped.patch
 usb-fix-formatting-of-superspeed-endpoints-in-proc-bus-usb-devices.patch
 usb-xhci-fix-unsafe-macro-definitions.patch
 usb-xhci-fix-math-in-xhci_get_endpoint_interval.patch
+x86-cpu-fix-regression-in-amd-errata-checking-code.patch
+net-ax25-fix-information-leak-to-userland-harder.patch
+net-fix-rds_iovec-page-count-overflow.patch
