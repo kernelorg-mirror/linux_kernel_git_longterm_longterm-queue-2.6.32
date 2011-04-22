@@ -1,0 +1,7 @@
+ath-add-missing-regdomain-pair-0x5c-mapping.patch
+block-blk-sysfs-fix-an-err-return-path-in-blk_register_queue.patch
+p54-initialize-extra_len-in-p54_tx_80211.patch
+intel-iommu-unlink-domain-from-iommu.patch
+intel-iommu-fix-get_domain_for_dev-error-path.patch
+drm-radeon-kms-fix-bad-shift-in-atom-iio-table-parser.patch
+nfs-nfs_wcc_update_inode-should-set-nfsi-attr_gencount.patch
