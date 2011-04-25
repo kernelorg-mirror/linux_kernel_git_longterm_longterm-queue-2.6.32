@@ -5,3 +5,10 @@ intel-iommu-unlink-domain-from-iommu.patch
 intel-iommu-fix-get_domain_for_dev-error-path.patch
 drm-radeon-kms-fix-bad-shift-in-atom-iio-table-parser.patch
 nfs-nfs_wcc_update_inode-should-set-nfsi-attr_gencount.patch
+serial-imx-read-cts-state-only-after-acking-cts-change-irq.patch
+asoc-fix-output-pga-enabling-in-wm_hubs-codecs.patch
+kconfig-avoid-buffer-underrun-in-choice-input.patch
+ubifs-fix-master-node-recovery.patch
+remove-extra-struct-page-member-from-the-buffer-info-structure.patch
+dasd-correct-device-table.patch
+iwlagn-support-new-5000-microcode.patch
