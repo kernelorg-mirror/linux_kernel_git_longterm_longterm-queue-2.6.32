@@ -14,3 +14,6 @@ dasd-correct-device-table.patch
 iwlagn-support-new-5000-microcode.patch
 atl1c-duplicate-atl1c_get_tpd.patch
 udp-fix-bogus-ufo-packet-generation.patch
+slub-fix-panic-with-discontigmem.patch
+set-memory-ranges-in-n_normal_memory-when-onlined.patch
+flexcop-pci-fix-__xlate_proc_name-warning-for-flexcop-pci.patch
