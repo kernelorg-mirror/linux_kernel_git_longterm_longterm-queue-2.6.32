@@ -17,3 +17,8 @@ udp-fix-bogus-ufo-packet-generation.patch
 slub-fix-panic-with-discontigmem.patch
 set-memory-ranges-in-n_normal_memory-when-onlined.patch
 flexcop-pci-fix-__xlate_proc_name-warning-for-flexcop-pci.patch
+m68k-mm-set-all-online-nodes-in-n_normal_memory.patch
+nfs-don-t-lose-ms_synchronous-on-remount-of-noac-mount.patch
+nfsv4.1-ensure-state-manager-thread-dies-on-last-umount.patch
+agp-fix-arbitrary-kernel-memory-writes.patch
+agp-fix-oom-and-buffer-overflow.patch
