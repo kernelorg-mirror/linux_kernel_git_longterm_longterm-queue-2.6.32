@@ -22,3 +22,4 @@ nfs-don-t-lose-ms_synchronous-on-remount-of-noac-mount.patch
 nfsv4.1-ensure-state-manager-thread-dies-on-last-umount.patch
 agp-fix-arbitrary-kernel-memory-writes.patch
 agp-fix-oom-and-buffer-overflow.patch
+input-xen-kbdfront-fix-mouse-getting-stuck-after-save-restore.patch
