@@ -23,3 +23,11 @@ nfsv4.1-ensure-state-manager-thread-dies-on-last-umount.patch
 agp-fix-arbitrary-kernel-memory-writes.patch
 agp-fix-oom-and-buffer-overflow.patch
 input-xen-kbdfront-fix-mouse-getting-stuck-after-save-restore.patch
+pmcraid-reject-negative-request-size.patch
+mpt2sas-prevent-heap-overflows-and-unchecked-reads.patch
+put-stricter-guards-on-queue-dead-checks.patch
+mmc-sdhci-pci-fix-error-case-in-sdhci_pci_probe_slot.patch
+mmc-sdhci-check-mrq-cmd-in-sdhci_tasklet_finish.patch
+mmc-sdhci-check-mrq-null-in-sdhci_tasklet_finish.patch
+usb-fix-regression-in-usbip-by-setting-has_tt-flag.patch
+x86-amd-fix-apic-timer-erratum-400-affecting-k8-rev.a-e-processors.patch
