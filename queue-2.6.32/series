@@ -137,3 +137,7 @@ tehuti-firmware-filename-is-tehuti-bdx.bin.patch
 wireless-b43-fix-error-path-in-sdio.patch
 libata-set-queue-dma-alignment-to-sector-size-for-atapi-too.patch
 usb-musb-core-set-has_tt-flag.patch
+iwlwifi-fix-skb-usage-after-free.patch
+0001-x86-pvclock-Move-scale_delta-into-common-header.patch
+kvm-x86-fix-a-possible-backwards-warp-of-kvmclock.patch
+0003-KVM-x86-Fix-kvmclock-bug.patch

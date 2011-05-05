@@ -1,0 +1,44 @@
+From mtosatti@redhat.com  Thu May  5 16:09:43 2011
+From: Marcelo Tosatti <mtosatti@redhat.com>
+Date: Wed, 04 May 2011 09:31:29 -0300
+Subject: KVM: x86: Fix kvmclock bug
+To: greg@kroah.com
+Cc: "Serge E. Hallyn" <serge.hallyn@canonical.com>, Zachary Amsden <zamsden@redhat.com>, Marcelo Tosatti <mtosatti@redhat.com>, avi@redhat.com, stable@kernel.org
+Message-ID: <20110504123327.498082735@redhat.com>
+Content-Disposition: inline; filename=0003-KVM-x86-Fix-kvmclock-bug.patch
+
+From: Zachary Amsden <zamsden@redhat.com>
+
+(backported from commit 28e4639adf0c9f26f6bb56149b7ab547bf33bb95)
+
+If preempted after kvmclock values are updated, but before hardware
+virtualization is entered, the last tsc time as read by the guest is
+never set.  It underflows the next time kvmclock is updated if there
+has not yet been a successful entry / exit into hardware virt.
+
+Fix this by simply setting last_tsc to the newly read tsc value so
+that any computed nsec advance of kvmclock is nulled.
+
+Signed-off-by: Zachary Amsden <zamsden@redhat.com>
+Signed-off-by: Marcelo Tosatti <mtosatti@redhat.com>
+
+BugLink: http://bugs.launchpad.net/bugs/714335
+
+Signed-off-by: Serge E. Hallyn <serge.hallyn@canonical.com>
+Reviewed-by: Stefan Bader <stefan.bader@canonical.com>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+
+---
+ arch/x86/kvm/x86.c |    1 +
+ 1 file changed, 1 insertion(+)
+
+--- a/arch/x86/kvm/x86.c
++++ b/arch/x86/kvm/x86.c
+@@ -694,6 +694,7 @@ static void kvm_write_guest_time(struct
+ 	vcpu->hv_clock.tsc_timestamp = tsc_timestamp;
+ 	vcpu->hv_clock.system_time = kernel_ns + v->kvm->arch.kvmclock_offset;
+ 	vcpu->last_kernel_ns = kernel_ns;
++	vcpu->last_guest_tsc = tsc_timestamp;
+ 
+ 	/*
+ 	 * The interface expects us to write an even number signaling that the
