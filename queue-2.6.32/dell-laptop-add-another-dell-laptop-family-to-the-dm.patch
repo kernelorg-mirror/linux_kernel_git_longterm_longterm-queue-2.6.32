@@ -1,0 +1,39 @@
+From bfc51e7c9a0e42dcb7e6203bbc501fbbec755eb0 Mon Sep 17 00:00:00 2001
+From: Rezwanul Kabir <Rezwanul_Kabir@dell.com>
+Date: Wed, 23 Jun 2010 12:02:43 -0500
+Subject: dell-laptop: Add another Dell laptop family to the DMI whitelist
+
+From: Rezwanul Kabir <Rezwanul_Kabir@dell.com>
+
+commit 410d44c74cf9942e3055d5b7d73953fac8efbacb upstream.
+
+This is to support Precision M4500 and others.
+
+Signed-off-by: Rezwanul Kabir <Rezwanul_Kabir@dell.com>
+Signed-off-by: Matthew Garrett <mjg@redhat.com>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+---
+ drivers/platform/x86/dell-laptop.c |    7 +++++++
+ 1 file changed, 7 insertions(+)
+
+--- a/drivers/platform/x86/dell-laptop.c
++++ b/drivers/platform/x86/dell-laptop.c
+@@ -72,6 +72,12 @@ static const struct dmi_system_id __init
+ 		},
+ 	},
+ 	{
++		.matches = {
++			DMI_MATCH(DMI_SYS_VENDOR, "Dell Inc."),
++			DMI_MATCH(DMI_CHASSIS_TYPE, "9"), /*Laptop*/
++		},
++	},
++	{
+ 		.ident = "Dell Computer Corporation",
+ 		.matches = {
+ 			DMI_MATCH(DMI_SYS_VENDOR, "Dell Computer Corporation"),
+@@ -404,4 +410,5 @@ MODULE_AUTHOR("Matthew Garrett <mjg@redh
+ MODULE_DESCRIPTION("Dell laptop driver");
+ MODULE_LICENSE("GPL");
+ MODULE_ALIAS("dmi:*svnDellInc.:*:ct8:*");
++MODULE_ALIAS("dmi:*svnDellInc.:*:ct9:*");
+ MODULE_ALIAS("dmi:*svnDellComputerCorporation.:*:ct8:*");

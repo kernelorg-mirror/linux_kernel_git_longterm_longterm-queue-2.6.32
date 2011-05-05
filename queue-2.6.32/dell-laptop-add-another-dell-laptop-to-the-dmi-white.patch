@@ -1,0 +1,40 @@
+From f47e3277d0ad1b2607d21f73f33e20a922073146 Mon Sep 17 00:00:00 2001
+From: Erik Andren <erik.andren@gmail.com>
+Date: Sun, 14 Feb 2010 11:53:23 -0500
+Subject: dell-laptop: Add another Dell laptop to the DMI whitelist
+
+From: Erik Andren <erik.andren@gmail.com>
+
+commit cb6a7937f4328a267e0806680ade500ed2c3c01a upstream.
+
+The Latitude C640 has another variation of dell in its DMI vendor entry.
+Add it to the whitelist in order to enjoy the sweet fruits of software
+backlight toggling.
+
+Signed-off-by: Erik Andren <erik.andren@gmail.com>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+---
+ drivers/platform/x86/dell-laptop.c |    8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+--- a/drivers/platform/x86/dell-laptop.c
++++ b/drivers/platform/x86/dell-laptop.c
+@@ -71,6 +71,13 @@ static const struct dmi_system_id __init
+ 			DMI_MATCH(DMI_CHASSIS_TYPE, "8"),
+ 		},
+ 	},
++	{
++		.ident = "Dell Computer Corporation",
++		.matches = {
++			DMI_MATCH(DMI_SYS_VENDOR, "Dell Computer Corporation"),
++			DMI_MATCH(DMI_CHASSIS_TYPE, "8"),
++		},
++	},
+ 	{ }
+ };
+ 
+@@ -397,3 +404,4 @@ MODULE_AUTHOR("Matthew Garrett <mjg@redh
+ MODULE_DESCRIPTION("Dell laptop driver");
+ MODULE_LICENSE("GPL");
+ MODULE_ALIAS("dmi:*svnDellInc.:*:ct8:*");
++MODULE_ALIAS("dmi:*svnDellComputerCorporation.:*:ct8:*");
