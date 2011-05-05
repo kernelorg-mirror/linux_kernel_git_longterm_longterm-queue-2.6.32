@@ -135,3 +135,5 @@ rt2500usb-fallback-to-sw-encryption-for-tkip-aes.patch
 sata_via-delay-on-vt6420-when-starting-atapi-dma-wri.patch
 tehuti-firmware-filename-is-tehuti-bdx.bin.patch
 wireless-b43-fix-error-path-in-sdio.patch
+libata-set-queue-dma-alignment-to-sector-size-for-atapi-too.patch
+usb-musb-core-set-has_tt-flag.patch
