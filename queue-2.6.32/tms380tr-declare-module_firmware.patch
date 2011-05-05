@@ -1,0 +1,27 @@
+From 235e56ed8a43921d51293b9b459d41df84ed01d0 Mon Sep 17 00:00:00 2001
+From: Ben Hutchings <ben@decadent.org.uk>
+Date: Sat, 7 Nov 2009 11:55:20 +0000
+Subject: tms380tr: declare MODULE_FIRMWARE
+
+From: Ben Hutchings <ben@decadent.org.uk>
+
+commit b3ccbb24e8914973be0d2ee7b66e44cecaed9bf5 upstream.
+
+Signed-off-by: Ben Hutchings <ben@decadent.org.uk>
+Signed-off-by: David S. Miller <davem@davemloft.net>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+---
+ drivers/net/tokenring/tms380tr.c |    2 ++
+ 1 file changed, 2 insertions(+)
+
+--- a/drivers/net/tokenring/tms380tr.c
++++ b/drivers/net/tokenring/tms380tr.c
+@@ -1364,6 +1364,8 @@ static int tms380tr_reset_adapter(struct
+ 	return (-1);
+ }
+ 
++MODULE_FIRMWARE("tms380tr.bin");
++
+ /*
+  * Starts bring up diagnostics of token ring adapter and evaluates
+  * diagnostic results.
