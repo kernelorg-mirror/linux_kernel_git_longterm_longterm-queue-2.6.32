@@ -141,3 +141,5 @@ iwlwifi-fix-skb-usage-after-free.patch
 0001-x86-pvclock-Move-scale_delta-into-common-header.patch
 kvm-x86-fix-a-possible-backwards-warp-of-kvmclock.patch
 0003-KVM-x86-Fix-kvmclock-bug.patch
+can-add-missing-socket-check-in-can-raw-release.patch
+fix-oops-in-scsi_run_queue.patch

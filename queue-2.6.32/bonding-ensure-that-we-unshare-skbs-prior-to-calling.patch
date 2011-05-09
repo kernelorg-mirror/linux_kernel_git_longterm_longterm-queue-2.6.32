@@ -76,7 +76,7 @@ causes pskb_may_pull to BUG halt when it does its skb_shared check.  Fix this by
 calling skb_share_check prior to the may_pull call sites in the bonding driver
 to clone the skb when needed.  Tested by myself and the reported successfully.
 
-Signed-off-by: Neil Horman
+Signed-off-by: Neil Horman <nhorman@tuxdriver.com>
 CC: Andy Gospodarek <andy@greyhouse.net>
 CC: Jay Vosburgh <fubar@us.ibm.com>
 CC: "David S. Miller" <davem@davemloft.net>

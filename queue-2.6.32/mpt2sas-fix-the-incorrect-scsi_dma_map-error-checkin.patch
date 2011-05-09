@@ -19,7 +19,7 @@ if (!sges_left) {
 }
 
 Signed-off-by: FUJITA Tomonori <fujita.tomonori@lab.ntt.co.jp>
-Acked-by: "Desai, Kashyap" <Kashyap.Desai@lsi.com>
+Acked-by: "Kashyap Desai" <Kashyap.Desai@lsi.com>
 Signed-off-by: James Bottomley <James.Bottomley@suse.de>
 Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
 ---
