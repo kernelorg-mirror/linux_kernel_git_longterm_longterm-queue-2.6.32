@@ -1,0 +1,2 @@
+cifs-check-for-bytes_remaining-going-to-zero-in-cifs_sesssetup.patch
+validate-size-of-efi-guid-partition-entries.patch
