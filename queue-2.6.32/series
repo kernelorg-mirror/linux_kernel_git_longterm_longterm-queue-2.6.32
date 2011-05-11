@@ -1,2 +1,4 @@
 cifs-check-for-bytes_remaining-going-to-zero-in-cifs_sesssetup.patch
 validate-size-of-efi-guid-partition-entries.patch
+dccp-handle-invalid-feature-options-length.patch
+cifs-fix-memory-over-bound-bug-in-cifs_parse_mount_options.patch
