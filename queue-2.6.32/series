@@ -3,3 +3,5 @@ validate-size-of-efi-guid-partition-entries.patch
 dccp-handle-invalid-feature-options-length.patch
 cifs-fix-memory-over-bound-bug-in-cifs_parse_mount_options.patch
 fix-time-inconsistencies-caused-by-intermediate-xtime_cache-values-being-read.patch
+ehea-fix-wrongly-reported-speed-and-port.patch
+net-slip-fix-ldisc-open-retval.patch
