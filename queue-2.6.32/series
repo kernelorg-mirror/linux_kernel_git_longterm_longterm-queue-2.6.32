@@ -5,3 +5,17 @@ cifs-fix-memory-over-bound-bug-in-cifs_parse_mount_options.patch
 fix-time-inconsistencies-caused-by-intermediate-xtime_cache-values-being-read.patch
 ehea-fix-wrongly-reported-speed-and-port.patch
 net-slip-fix-ldisc-open-retval.patch
+ne-h8300-fix-regression-caused-during-net_device_ops-conversion.patch
+hydra-fix-regression-caused-during-net_device_ops-conversion.patch
+libertas-fix-cmdpendingq-locking.patch
+zorro8390-fix-regression-caused-during-net_device_ops-conversion.patch
+cifs-add-fallback-in-is_path_accessible-for-old-servers.patch
+revert-x86-amd-fix-apic-timer-erratum-400-affecting-k8-rev.a-e-processors.patch
+x86-amd-fix-arat-feature-setting-again.patch
+clocksource-install-completely-before-selecting.patch
+tick-clear-broadcast-active-bit-when-switching-to-oneshot.patch
+x86-apic-fix-spurious-error-interrupts-triggering-on-all-non-boot-aps.patch
+x86-mce-amd-fix-leaving-freed-data-in-a-list.patch
+megaraid_sas-sanity-check-user-supplied-length-before-passing-it-to-dma_alloc_coherent.patch
+vmxnet3-fix-inconsistent-lro-state-after-initialization.patch
+netxen-remove-references-to-unified-firmware-file.patch
