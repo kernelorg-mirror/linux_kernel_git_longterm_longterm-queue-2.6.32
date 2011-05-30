@@ -28,3 +28,13 @@ mm-page_alloc.c-prevent-unending-loop-in.patch
 pci-allow-matching-of-prefetchable-resources-to.patch
 loop-limit-max_part-module-param-to-disk_max_parts.patch
 loop-handle-on-demand-devices-correctly.patch
+usb-cp210x-add-4-device-ids-for-ac-services-devices.patch
+usb-moto_modem-add-usb-identifier-for-the-motorola-ve240.patch
+usb-serial-ftdi_sio-adding-support-for-tavir-stk500.patch
+usb-gamin_gps-fix-for-data-transfer-problems-in-native.patch
+usb-gadget-at91sam9g20-fix-end-point-max-packet-size.patch
+usb-gadget-rndis-don-t-test-against-req-length.patch
+xhci-fix-full-speed-binterval-encoding.patch
+ohci-fix-regression-caused-by-nvidia-shutdown-workaround.patch
+p54usb-add-zoom-4410-usbid.patch
+ecryptfs-allow-2-scatterlist-entries-for-encrypted.patch
