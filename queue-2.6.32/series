@@ -4,3 +4,7 @@ cpu-hotplug-re-create-sysfs-directory-and-symlinks.patch
 fix-memory-leak-in-cpufreq_stat.patch
 powerpc-kexec-fix-memory-corruption-from-unallocated-slaves.patch
 powerpc-oprofile-handle-events-that-raise-an-exception-without-overflowing.patch
+block-rescan-partitions-on-invalidated-devices-on-enomedia.patch
+block-add-proper-state-guards-to-__elv_next_request.patch
+mtd-mtdconcat-fix-nand-oob-write.patch
+mtd-return-badblockbits-back.patch
