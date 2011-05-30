@@ -8,3 +8,4 @@ block-rescan-partitions-on-invalidated-devices-on-enomedia.patch
 block-add-proper-state-guards-to-__elv_next_request.patch
 mtd-mtdconcat-fix-nand-oob-write.patch
 mtd-return-badblockbits-back.patch
+x86-64-bit-fix-copy__user-checks-for-the.patch
