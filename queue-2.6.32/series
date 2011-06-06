@@ -7,13 +7,11 @@ powerpc-oprofile-handle-events-that-raise-an-exception-without-overflowing.patch
 block-rescan-partitions-on-invalidated-devices-on-enomedia.patch
 block-add-proper-state-guards-to-__elv_next_request.patch
 mtd-mtdconcat-fix-nand-oob-write.patch
-mtd-return-badblockbits-back.patch
 x86-64-bit-fix-copy__user-checks-for-the.patch
 ext3-fix-fs-corruption-when-make_indexed_dir-fails.patch
 jbd-fix-forever-sleeping-process-in-do_get_write_access.patch
 jbd-fix-fsync-tid-wraparound-bug.patch
 ext4-release-page-cache-in-ext4_mb_load_buddy-error-path.patch
-bnx2i-fixed-packet-error-created-when-the-sq_size-is.patch
 fix-ultrastor-asm-snippet.patch
 x86-amd-do-not-enable-arat-feature-on-amd-processors-below.patch
 x86-amd-use-_safe-msr-access-for-garttlbwlk-disable-code.patch
@@ -54,3 +52,9 @@ fix-refcounting-bug-in-scsi_get_host_dev.patch
 fix-duplicate-removal-on-error-path-in.patch
 ubifs-fix-shrinker-object-count-reports.patch
 ubifs-fix-memory-leak-on-error-path.patch
+nbd-limit-module-parameters-to-a-sane-value.patch
+block-export-blk_-get-put-_queue.patch
+fix-oops-caused-by-queue-refcounting-failure.patch
+mm-fix-enospc-returned-by-handle_mm_fault.patch
+pci-set-pcie-maxpayload-for-card-during-hotplug-insertion.patch
+nl80211-fix-check-for-valid-ssid-size-in-scan-operations.patch
