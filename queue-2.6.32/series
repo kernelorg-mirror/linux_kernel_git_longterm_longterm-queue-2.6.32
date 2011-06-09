@@ -58,3 +58,10 @@ fix-oops-caused-by-queue-refcounting-failure.patch
 mm-fix-enospc-returned-by-handle_mm_fault.patch
 pci-set-pcie-maxpayload-for-card-during-hotplug-insertion.patch
 nl80211-fix-check-for-valid-ssid-size-in-scan-operations.patch
+lockdep-fix-lock_is_held-on-recursion.patch
+drm-i915-add-a-no-lvds-quirk-for-the-asus-eeebox-pc-eb1007.patch
+drm-radeon-kms-fix-for-radeon-on-systems-4gb-without.patch
+fat-fix-corrupt-inode-flags-when-remove-attr_sys-flag.patch
+xen-off-by-one-errors-in-multicalls.c.patch
+x86-amd-iommu-fix-3-possible-endless-loops.patch
+usb-cdc-acm-adding-second-acm-channel-support-for-nokia-e7.patch
