@@ -65,3 +65,5 @@ fat-fix-corrupt-inode-flags-when-remove-attr_sys-flag.patch
 xen-off-by-one-errors-in-multicalls.c.patch
 x86-amd-iommu-fix-3-possible-endless-loops.patch
 usb-cdc-acm-adding-second-acm-channel-support-for-nokia-e7.patch
+usb-core-tolerate-protocol-stall-during-hub-and-port.patch
+usb-serial-add-another-4n-galaxy.de-pid-to-ftdi_sio-driver.patch
