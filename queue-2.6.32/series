@@ -67,3 +67,6 @@ x86-amd-iommu-fix-3-possible-endless-loops.patch
 usb-cdc-acm-adding-second-acm-channel-support-for-nokia-e7.patch
 usb-core-tolerate-protocol-stall-during-hub-and-port.patch
 usb-serial-add-another-4n-galaxy.de-pid-to-ftdi_sio-driver.patch
+usb-xhci-fix-interval-calculation-for-fs-isoc-endpoints.patch
+alsa-hda-fix-quirk-for-dell-inspiron-910.patch
+oprofile-dcookies-fix-possible-circular-locking-dependency.patch
