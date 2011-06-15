@@ -88,3 +88,4 @@ xen-events-do-not-unmask-event-channels-on-resume.patch
 genirq-add-irqf_force_resume.patch
 xen-use-irqf_force_resume.patch
 time-compensate-for-rounding-on-odd-frequency-clocksources.patch
+revert-iwlagn-support-new-5000-microcode.patch

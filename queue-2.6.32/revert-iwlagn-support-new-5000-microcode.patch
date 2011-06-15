@@ -1,0 +1,38 @@
+From e8bbe3b2fd5a1040339def2f5d323703b04dfdc6 Mon Sep 17 00:00:00 2001
+From: Greg Kroah-Hartman <gregkh@suse.de>
+Date: Wed, 15 Jun 2011 13:12:35 -0700
+Subject: [PATCH] Revert "iwlagn: Support new 5000 microcode."
+
+This reverts commit 6f63415fc1b690cb50c2ad48ba6e9e6e88e271b4.
+
+It turns out this is not what we want to have happen for the .32 and
+.33-longterm kernels as it does not work properly at all.
+
+This was reported by Gentoo, Arch, and Canonical developers as causing
+problems for their users:
+	https://bugs.archlinux.org/task/24302
+	http://bugs.gentoo.org/show_bug.cgi?id=359445
+	https://bugs.launchpad.net/ubuntu/+source/linux/+bug/796336
+
+Cc: Herton Ronaldo Krzesinski <herton.krzesinski@canonical.com>
+Cc: Gordon Malm <gengor@gentoo.org>
+Cc: Don Fry <donald.h.fry@intel.com>
+Cc: Wey-Yi Guy <wey-yi.w.guy@intel.com>
+Cc: Stanislaw Gruszka <sgruszka@redhat.com>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+
+---
+ drivers/net/wireless/iwlwifi/iwl-5000.c |    2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+--- a/drivers/net/wireless/iwlwifi/iwl-5000.c
++++ b/drivers/net/wireless/iwlwifi/iwl-5000.c
+@@ -47,7 +47,7 @@
+ #include "iwl-6000-hw.h"
+ 
+ /* Highest firmware API version supported */
+-#define IWL5000_UCODE_API_MAX 5
++#define IWL5000_UCODE_API_MAX 2
+ #define IWL5150_UCODE_API_MAX 2
+ 
+ /* Lowest firmware API version supported */
