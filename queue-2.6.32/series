@@ -80,3 +80,11 @@ pata_cmd64x-cmd648_bmdma_stop-fix.patch
 pata_cmd64x-remove-unused-definitions.patch
 pata_cm64x-fix-boot-crash-on-parisc.patch
 acpi-use-_hid-when-supplied-by-root-level-devices.patch
+xfs-properly-account-for-reclaimed-inodes.patch
+exec-delay-address-limit-change-until-point-of-no-return.patch
+netfilter-ipv6-initialize-tos-field-in-reject-target-module.patch
+netfilter-ipv6-fix-dscp-mangle-code.patch
+xen-events-do-not-unmask-event-channels-on-resume.patch
+genirq-add-irqf_force_resume.patch
+xen-use-irqf_force_resume.patch
+time-compensate-for-rounding-on-odd-frequency-clocksources.patch
