@@ -74,3 +74,9 @@ cpufreq-remove-cpufreq_stats-sysfs-entries-on-module-unload.patch
 md-check-hot_remove_disk-when-removing-disk.patch
 md-raid5-fix-raid5_set_bi_hw_segments.patch
 md-raid5-fix-fua-request-handling-in-ops_run_io.patch
+ata-use-pci_dev-revision.patch
+pata_cmd64x-fix-pio-setup.patch
+pata_cmd64x-cmd648_bmdma_stop-fix.patch
+pata_cmd64x-remove-unused-definitions.patch
+pata_cm64x-fix-boot-crash-on-parisc.patch
+acpi-use-_hid-when-supplied-by-root-level-devices.patch
