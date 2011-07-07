@@ -1,2 +1,9 @@
 ksm-fix-null-pointer-dereference-in.patch
 migrate-don-t-account-swapcache-as-shmem.patch
+xen-partially-revert-xen-set-max_pfn_mapped-to-the-last.patch
+clocksource-make-watchdog-robust-vs.-interruption.patch
+tty-ldisc-do-not-close-until-there-are-readers.patch
+xhci-reject-double-add-of-active-endpoints.patch
+pm-free-memory-bitmaps-if-opening-dev-snapshot-fails.patch
+ath5k-fix-memory-leak-when-fewer-than-n_pd_curves-are-in.patch
+ath9k-fix-suspend-resume-when-no-interface-is-up.patch
