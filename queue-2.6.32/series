@@ -20,7 +20,6 @@ sunrpc-ensure-the-rpc-client-only-quits-on-fatal-signals.patch
 taskstats-don-t-allow-duplicate-entries-in-listener-mode.patch
 usb-don-t-let-errors-prevent-system-sleep.patch
 usb-don-t-let-the-hub-driver-prevent-system-sleep.patch
-usb-fix-regression-occurring-during-device-removal.patch
 uml-fix-config_static_link-y-build-failure-with-newer-glibc.patch
 um-os-linux-mem.c-needs-sys-stat.h.patch
 netlink-make-nlmsg_find_attr-take-a-const-nlmsghdr.patch
