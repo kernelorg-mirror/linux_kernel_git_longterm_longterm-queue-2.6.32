@@ -24,3 +24,11 @@ uml-fix-config_static_link-y-build-failure-with-newer-glibc.patch
 um-os-linux-mem.c-needs-sys-stat.h.patch
 netlink-make-nlmsg_find_attr-take-a-const-nlmsghdr.patch
 inet_diag-fix-inet_diag_bc_audit.patch
+pm-hibernate-avoid-hitting-oom-during-preallocation-of-memory.patch
+pm-hibernate-fix-free_unnecessary_pages.patch
+bug.h-add-warn_ratelimit.patch
+net-filter-use-warn_ratelimit.patch
+af_packet-prevent-information-leak.patch
+net-ipv4-check-for-mistakenly-passed-in-non-ipv4-address.patch
+ipv6-udp-use-the-correct-variable-to-determine-non-blocking-condition.patch
+udp-recvmsg-clear-msg_trunc-flag-when-starting-over-for-a-new-packet.patch
