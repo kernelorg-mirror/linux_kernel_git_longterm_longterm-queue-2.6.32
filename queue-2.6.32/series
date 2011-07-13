@@ -6,7 +6,6 @@ tty-ldisc-do-not-close-until-there-are-readers.patch
 xhci-reject-double-add-of-active-endpoints.patch
 pm-free-memory-bitmaps-if-opening-dev-snapshot-fails.patch
 ath5k-fix-memory-leak-when-fewer-than-n_pd_curves-are-in.patch
-ath9k-fix-suspend-resume-when-no-interface-is-up.patch
 mm-fix-negative-commitlimit-when-gigantic-hugepages-are.patch
 uvcvideo-remove-buffers-from-the-queues-when.patch
 watchdog-mtx1-wdt-request-gpio-before-using-it.patch
