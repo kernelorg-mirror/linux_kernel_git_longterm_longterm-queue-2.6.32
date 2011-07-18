@@ -1,0 +1,8 @@
+asoc-fix-blackfin-i2s-_pointer-implementation-return-in.patch
+v4l2-ioctl.c-prefill-tuner-type-for-g_frequency-and.patch
+pvrusb2-fix-g-s_tuner-support.patch
+bttv-fix-s_tuner-for-radio.patch
+fs-partitions-efi.c-corrupted-guid-partition-tables-can-cause-kernel-oops.patch
+nfsv4.1-update-nfs4_fattr_bitmap_maxsz.patch
+sunrpc-fix-a-race-between-work-queue-and-rpc_killall_tasks.patch
+sunrpc-fix-use-of-static-variable-in-rpcb_getport_async.patch
