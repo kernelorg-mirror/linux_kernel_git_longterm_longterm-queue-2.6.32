@@ -6,3 +6,6 @@ fs-partitions-efi.c-corrupted-guid-partition-tables-can-cause-kernel-oops.patch
 nfsv4.1-update-nfs4_fattr_bitmap_maxsz.patch
 sunrpc-fix-a-race-between-work-queue-and-rpc_killall_tasks.patch
 sunrpc-fix-use-of-static-variable-in-rpcb_getport_async.patch
+si4713-i2c-avoid-potential-buffer-overflow-on-si4713.patch
+hwmon-asus_atk0110-fix-memory-leak.patch
+hwmon-max1111-fix-race-condition-causing-null-pointer-exception.patch
