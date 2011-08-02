@@ -20,3 +20,6 @@ usb-ohci-fix-another-regression-for-nvidia-controllers.patch
 usb-musb-restore-index-register-in-resume-path.patch
 usb-dummy-hcd-needs-the-has_tt-flag.patch
 arm-pxa-cm-x300-fix-v3020-rtc-functionality.patch
+jme-fix-unmap-error-causing-system-freeze.patch
+libsas-remove-expander-from-dev-list-on-error.patch
+mac80211-restart-sta-timers-only-on-associated-state.patch
