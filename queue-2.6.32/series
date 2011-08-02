@@ -23,3 +23,16 @@ arm-pxa-cm-x300-fix-v3020-rtc-functionality.patch
 jme-fix-unmap-error-causing-system-freeze.patch
 libsas-remove-expander-from-dev-list-on-error.patch
 mac80211-restart-sta-timers-only-on-associated-state.patch
+blacklist-traxdata-cdr4120-and-iomega-zip-drive-to-avoid-lock-ups.patch
+ses-requesting-a-fault-indication.patch
+fix-crash-in-scsi_dispatch_cmd.patch
+pmcraid-reject-negative-request-size.patch
+kexec-x86-fix-incorrect-jump-back-address-if-not.patch
+powerpc-kdump-fix-timeout-in-crash_kexec_wait_realmode.patch
+pci-ari-is-a-pcie-v2-feature.patch
+cciss-do-not-attempt-to-read-from-a-write-only-register.patch
+xtensa-prevent-arbitrary-read-in-ptrace.patch
+ext3-fix-oops-in-ext3_try_to_allocate_with_rsv.patch
+svcrpc-fix-list-corrupting-race-on-nfsd-shutdown.patch
+ehci-only-power-off-port-if-over-current-is-active.patch
+ehci-fix-direction-handling-for-interrupt-data-toggles.patch
