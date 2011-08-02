@@ -36,3 +36,15 @@ ext3-fix-oops-in-ext3_try_to_allocate_with_rsv.patch
 svcrpc-fix-list-corrupting-race-on-nfsd-shutdown.patch
 ehci-only-power-off-port-if-over-current-is-active.patch
 ehci-fix-direction-handling-for-interrupt-data-toggles.patch
+powerpc-pseries-hvconsole-fix-dropped-console-output.patch
+x86-hpet-avoid-the-comparator-readback-penalty.patch
+x86-hpet-chose-a-paranoid-safe-value-for-the-etime-check.patch
+revert-block-rescan-partitions-on-invalidated-devices-on-enomedia.patch
+cifs-clean-up-cifs_find_smb_ses-try-2.patch
+cifs-fix-null-pointer-dereference-in-cifs_find_smb_ses.patch
+cifs-check-for-null-session-password.patch
+gre-fix-netns-vs-proto-registration-ordering.patch
+netns-xfrm-fixup-xfrm6_tunnel-error-propagation.patch
+tunnels-fix-netns-vs-proto-registration-ordering.patch
+alpha-fix-several-security-issues.patch
+proc-restrict-access-to-proc-pid-io.patch
