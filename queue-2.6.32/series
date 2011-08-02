@@ -2,12 +2,11 @@ asoc-fix-blackfin-i2s-_pointer-implementation-return-in.patch
 v4l2-ioctl.c-prefill-tuner-type-for-g_frequency-and.patch
 pvrusb2-fix-g-s_tuner-support.patch
 bttv-fix-s_tuner-for-radio.patch
-fs-partitions-efi.c-corrupted-guid-partition-tables-can-cause-kernel-oops.patch
+gro-only-reset-frag0-when-skb-can-be-pulled.patch
 nfsv4.1-update-nfs4_fattr_bitmap_maxsz.patch
 sunrpc-fix-a-race-between-work-queue-and-rpc_killall_tasks.patch
 sunrpc-fix-use-of-static-variable-in-rpcb_getport_async.patch
 si4713-i2c-avoid-potential-buffer-overflow-on-si4713.patch
-hwmon-asus_atk0110-fix-memory-leak.patch
 hwmon-max1111-fix-race-condition-causing-null-pointer-exception.patch
 bridge-send-proper-message_age-in-config-bpdu.patch
 davinci-dm365-evm-fix-video-input-mux-bits.patch
@@ -16,3 +15,8 @@ x86-make-dell-latitude-e5420-use-reboot-pci.patch
 usb-pl2303-add-adlink-nd-6530-usb-ids.patch
 usb-pl2303.h-checkpatch-cleanups.patch
 usb-serial-add-ids-for-winchiphead-usb-rs232-adapter.patch
+staging-comedi-fix-infoleak-to-userspace.patch
+usb-ohci-fix-another-regression-for-nvidia-controllers.patch
+usb-musb-restore-index-register-in-resume-path.patch
+usb-dummy-hcd-needs-the-has_tt-flag.patch
+arm-pxa-cm-x300-fix-v3020-rtc-functionality.patch
