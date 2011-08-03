@@ -48,3 +48,7 @@ netns-xfrm-fixup-xfrm6_tunnel-error-propagation.patch
 tunnels-fix-netns-vs-proto-registration-ordering.patch
 alpha-fix-several-security-issues.patch
 proc-restrict-access-to-proc-pid-io.patch
+alsa-sound-core-pcm_compat.c-adjust-array-index.patch
+dm-mpath-fix-potential-null-pointer-in-feature-arg.patch
+dm-fix-idr-leak-on-module-removal.patch
+perf-overflow-perf_count_sw_cpu_clock-crashes-recent-kernels.patch
