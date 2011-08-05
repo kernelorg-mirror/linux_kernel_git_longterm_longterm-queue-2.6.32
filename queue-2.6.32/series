@@ -52,3 +52,4 @@ alsa-sound-core-pcm_compat.c-adjust-array-index.patch
 dm-mpath-fix-potential-null-pointer-in-feature-arg.patch
 dm-fix-idr-leak-on-module-removal.patch
 perf-overflow-perf_count_sw_cpu_clock-crashes-recent-kernels.patch
+atm-allow-routed-mode-operation-again.patch
