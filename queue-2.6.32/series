@@ -25,7 +25,6 @@ libsas-remove-expander-from-dev-list-on-error.patch
 mac80211-restart-sta-timers-only-on-associated-state.patch
 blacklist-traxdata-cdr4120-and-iomega-zip-drive-to-avoid-lock-ups.patch
 ses-requesting-a-fault-indication.patch
-fix-crash-in-scsi_dispatch_cmd.patch
 pmcraid-reject-negative-request-size.patch
 kexec-x86-fix-incorrect-jump-back-address-if-not.patch
 powerpc-kdump-fix-timeout-in-crash_kexec_wait_realmode.patch
