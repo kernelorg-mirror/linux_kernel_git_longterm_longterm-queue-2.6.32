@@ -1,2 +1,4 @@
 0001-crypto-Move-md5_transform-to-lib-md5.c.patch
 0002-net-Compute-protocol-sequence-numbers-and-fragment-I.patch
+alsa-timer-fix-oops-at-closing-slave-timer.patch
+alsa-snd-usb-caiaq-fix-keymap-for-rigkontrol3.patch
