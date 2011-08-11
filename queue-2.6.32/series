@@ -2,3 +2,5 @@
 0002-net-Compute-protocol-sequence-numbers-and-fragment-I.patch
 alsa-timer-fix-oops-at-closing-slave-timer.patch
 alsa-snd-usb-caiaq-fix-keymap-for-rigkontrol3.patch
+powerpc-fix-device-tree-claim-code.patch
+powerpc-pseries-fix-kexec-on-machines-with-more-than-4tb-of-ram.patch
