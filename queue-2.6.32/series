@@ -1,0 +1,4 @@
+usb-xhci-fix-os-want-to-own-hc.patch
+usb-assign-instead-of-equal-in-usbtmc.c.patch
+usb-usb-storage-unusual_devs-entry-for-arm-v2m.patch
+usb-serial-added-device-id-for-qualcomm-modem-in.patch
