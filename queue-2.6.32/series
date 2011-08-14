@@ -3,3 +3,5 @@ usb-assign-instead-of-equal-in-usbtmc.c.patch
 usb-usb-storage-unusual_devs-entry-for-arm-v2m.patch
 usb-serial-added-device-id-for-qualcomm-modem-in.patch
 atm-br2864-sent-packets-truncated-in-vc-routed-mode.patch
+hwmon-ibmaem-add-missing-kfree.patch
+alsa-snd-usb-caiaq-correct-offset-fields-of-outbound.patch
