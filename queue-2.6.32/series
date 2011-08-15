@@ -5,3 +5,4 @@ usb-serial-added-device-id-for-qualcomm-modem-in.patch
 atm-br2864-sent-packets-truncated-in-vc-routed-mode.patch
 hwmon-ibmaem-add-missing-kfree.patch
 alsa-snd-usb-caiaq-correct-offset-fields-of-outbound.patch
+mm-fix-wrong-vmap-address-calculations-with-odd-nr_cpus.patch
