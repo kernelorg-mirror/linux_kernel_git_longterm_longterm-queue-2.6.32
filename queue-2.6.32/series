@@ -8,3 +8,4 @@ alsa-snd-usb-caiaq-correct-offset-fields-of-outbound.patch
 mm-fix-wrong-vmap-address-calculations-with-odd-nr_cpus.patch
 perf-tools-do-not-look-at-.-config-for-configuration.patch
 fs-partitions-efi.c-corrupted-guid-partition-tables-can-cause-kernel-oops.patch
+befs-validate-length-of-long-symbolic-links.patch
