@@ -11,3 +11,4 @@ fs-partitions-efi.c-corrupted-guid-partition-tables-can-cause-kernel-oops.patch
 befs-validate-length-of-long-symbolic-links.patch
 alsa-snd_usb_caiaq-track-submitted-output-urbs.patch
 alsa-ac97-add-hp-compaq-dc5100-sff-pt003aw-to-headphone-jack-sense-whitelist.patch
+futex-fix-regression-with-read-only-mappings.patch
