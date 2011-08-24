@@ -12,3 +12,7 @@ befs-validate-length-of-long-symbolic-links.patch
 alsa-snd_usb_caiaq-track-submitted-output-urbs.patch
 alsa-ac97-add-hp-compaq-dc5100-sff-pt003aw-to-headphone-jack-sense-whitelist.patch
 futex-fix-regression-with-read-only-mappings.patch
+x86-32-vdso-on-system-call-restart-after-sysenter-use-int.patch
+x86-uv-remove-uv-delay-in-starting-slave-cpus.patch
+drm-ttm-fix-ttm_bo_add_ttm-user-failure-path.patch
+fuse-check-size-of-fuse_notify_inval_entry-message.patch
