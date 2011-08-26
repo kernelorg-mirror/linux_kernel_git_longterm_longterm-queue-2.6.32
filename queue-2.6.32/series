@@ -1,1 +1,2 @@
 usb-ftdi_sio-add-calao-reference-board-support.patch
+usb-ehci-do-not-rely-on-port_suspend-to-stop-usb-resuming-in-ehci_bus_resume.patch
