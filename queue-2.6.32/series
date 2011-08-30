@@ -2,3 +2,8 @@ usb-ftdi_sio-add-calao-reference-board-support.patch
 usb-ehci-do-not-rely-on-port_suspend-to-stop-usb-resuming-in-ehci_bus_resume.patch
 rt2x00-do-not-drop-usb-dev-reference-counter-on-suspend.patch
 atm-br2684-fix-oops-due-to-skb-dev-being-null.patch
+sparc-allow-handling-signals-when-stack-is-corrupted.patch
+sparc-fix-array-bounds-error-setting-up-pcic-nmi-trap.patch
+fix-broken-backport-for-ipv6-tunnels.patch
+net-fix-ipv6-gso-type-checks-in-intel-ethernet-drivers.patch
+ipv6-add-gso-support-on-forwarding-path.patch
