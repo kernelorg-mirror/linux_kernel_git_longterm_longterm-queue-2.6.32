@@ -7,3 +7,5 @@ sparc-fix-array-bounds-error-setting-up-pcic-nmi-trap.patch
 fix-broken-backport-for-ipv6-tunnels.patch
 net-fix-ipv6-gso-type-checks-in-intel-ethernet-drivers.patch
 ipv6-add-gso-support-on-forwarding-path.patch
+revert-x86-hotplug-use-mwait-to-offline-a-processor-fix-the.patch
+gro-fix-merging-a-paged-skb-after-non-paged-skbs.patch
