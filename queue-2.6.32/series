@@ -9,3 +9,4 @@ net-fix-ipv6-gso-type-checks-in-intel-ethernet-drivers.patch
 ipv6-add-gso-support-on-forwarding-path.patch
 revert-x86-hotplug-use-mwait-to-offline-a-processor-fix-the.patch
 gro-fix-merging-a-paged-skb-after-non-paged-skbs.patch
+xen-blkfront-fix-data-size-for-xenbus_gather-in-blkfront_connect.patch
