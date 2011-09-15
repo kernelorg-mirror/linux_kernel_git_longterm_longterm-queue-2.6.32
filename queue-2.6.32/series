@@ -11,3 +11,4 @@ revert-x86-hotplug-use-mwait-to-offline-a-processor-fix-the.patch
 gro-fix-merging-a-paged-skb-after-non-paged-skbs.patch
 xen-blkfront-fix-data-size-for-xenbus_gather-in-blkfront_connect.patch
 md-linear-avoid-corrupting-structure-while-waiting-for.patch
+powerpc-mpic-fix-problem-that-affinity-is-not-updated.patch
