@@ -13,3 +13,7 @@ xen-blkfront-fix-data-size-for-xenbus_gather-in-blkfront_connect.patch
 md-linear-avoid-corrupting-structure-while-waiting-for.patch
 powerpc-mpic-fix-problem-that-affinity-is-not-updated.patch
 powerpc-pci-check-devices-status-property-when-scanning-of.patch
+xen-x86_32-do-not-enable-iterrupts-when-returning-from.patch
+xen-smp-warn-user-why-they-keel-over-nosmp-or-noapic-and-what-to-use-instead.patch
+arm-davinci-da850-evm-read-mac-address-from-spi-flash.patch
+md-fix-handling-for-devices-from-2tb-to-4tb-in-0.90.patch
