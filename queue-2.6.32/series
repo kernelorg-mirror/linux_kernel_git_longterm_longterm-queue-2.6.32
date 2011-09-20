@@ -21,3 +21,8 @@ net-9p-fix-client-code-to-fail-more-gracefully-on-protocol-error.patch
 fs-9p-fid-is-not-valid-after-a-failed-clunk.patch
 net-9p-fix-the-msize-calculation.patch
 irda-fix-smsc-ircc2-section-mismatch-warning.patch
+qla2xxx-correct-inadvertent-loop-state-transitions-during-port-update-handling.patch
+e1000-fix-driver-to-be-used-on-pa-risc-c8000-workstations.patch
+asoc-fix-reporting-of-partial-jack-updates.patch
+alsa-hda-cirrus-fix-surround-speaker-volume-control-name.patch
+drm-radeon-kms-fix-typo-in-r100_blit_copy.patch
