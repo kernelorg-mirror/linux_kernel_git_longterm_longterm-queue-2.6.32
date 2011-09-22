@@ -29,3 +29,6 @@ drm-radeon-kms-fix-typo-in-r100_blit_copy.patch
 cifs-fix-possible-memory-corruption-in-cifsfindnext.patch
 b43-fix-beacon-problem-in-ad-hoc-mode.patch
 wireless-reset-beacon_found-while-updating-regulatory.patch
+usb-pl2303-correctly-handle-baudrates-above-115200.patch
+asix-add-ax88772b-usb-id.patch
+hvc_console-improve-tty-console-put_chars-handling.patch
