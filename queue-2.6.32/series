@@ -32,3 +32,5 @@ wireless-reset-beacon_found-while-updating-regulatory.patch
 usb-pl2303-correctly-handle-baudrates-above-115200.patch
 asix-add-ax88772b-usb-id.patch
 hvc_console-improve-tty-console-put_chars-handling.patch
+tpm-call-tpm_transmit-with-correct-size.patch
+tpm-zero-buffer-after-copying-to-userspace.patch
