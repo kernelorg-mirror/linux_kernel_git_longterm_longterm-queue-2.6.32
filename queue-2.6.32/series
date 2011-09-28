@@ -34,3 +34,6 @@ asix-add-ax88772b-usb-id.patch
 hvc_console-improve-tty-console-put_chars-handling.patch
 tpm-call-tpm_transmit-with-correct-size.patch
 tpm-zero-buffer-after-copying-to-userspace.patch
+libiscsi_tcp-fix-lld-data-allocation.patch
+cnic-improve-netdev_up-event-handling.patch
+alsa-hda-realtek-avoid-bogus-hp-pin-assignment.patch
