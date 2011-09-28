@@ -37,3 +37,8 @@ tpm-zero-buffer-after-copying-to-userspace.patch
 libiscsi_tcp-fix-lld-data-allocation.patch
 cnic-improve-netdev_up-event-handling.patch
 alsa-hda-realtek-avoid-bogus-hp-pin-assignment.patch
+3w-9xxx-fix-iommu_iova-leak.patch
+aacraid-reset-should-disable-msi-interrupt.patch
+libsas-fix-failure-to-revalidate-domain-for-anything-but-the-first-expander-child.patch
+cfg80211-fix-validation-of-akm-suites.patch
+splice-direct_splice_actor-should-not-use-pos-in-sd.patch
