@@ -43,3 +43,4 @@ libsas-fix-failure-to-revalidate-domain-for-anything-but-the-first-expander-chil
 cfg80211-fix-validation-of-akm-suites.patch
 splice-direct_splice_actor-should-not-use-pos-in-sd.patch
 libsas-fix-panic-when-single-phy-is-disabled-on-a-wide-port.patch
+ahci-enable-sb600-64bit-dma-on-asus-m3a.patch
