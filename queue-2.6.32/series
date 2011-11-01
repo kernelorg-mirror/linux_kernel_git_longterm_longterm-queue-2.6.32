@@ -46,3 +46,5 @@ libsas-fix-panic-when-single-phy-is-disabled-on-a-wide-port.patch
 ahci-enable-sb600-64bit-dma-on-asus-m3a.patch
 hid-usbhid-add-support-for-sigma-micro-chip.patch
 hwmon-w83627ehf-properly-report-thermal-diode-sensors.patch
+x25-prevent-skb-overreads-when-checking-call-user-data.patch
+block-check-for-proper-length-of-iov-entries-earlier-in.patch
