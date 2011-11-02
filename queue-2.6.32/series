@@ -96,3 +96,12 @@ revert-mips-mtx-1-make-au1000_eth-probe-all-phy.patch
 watchdog-mtx1-wdt-fix-build-failure.patch
 kcore-fix-test-for-end-of-list.patch
 thinkpad-acpi-module-autoloading-for-newer-lenovo-thinkpads.patch
+scm-lower-scm_max_fd.patch
+deal-with-races-in-proc-syscall-stack-personality.patch
+nlm-don-t-hang-forever-on-nlm-unlock-requests.patch
+bluetooth-l2cap-and-rfcomm-fix-1-byte-infoleak-to-userspace.patch
+vm-fix-vm_pgoff-wrap-in-stack-expansion.patch
+vm-fix-vm_pgoff-wrap-in-upward-expansion.patch
+bluetooth-prevent-buffer-overflow-in-l2cap-config-request.patch
+nl80211-fix-overflow-in-ssid_len.patch
+net_sched-fix-qdisc_notify.patch
