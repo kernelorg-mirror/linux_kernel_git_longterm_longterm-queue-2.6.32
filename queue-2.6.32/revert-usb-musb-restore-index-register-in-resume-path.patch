@@ -1,4 +1,4 @@
-rom c7552a202dea01d2861f0a1629edb362f78a029d Mon Sep 17 00:00:00 2001
+From c7552a202dea01d2861f0a1629edb362f78a029d Mon Sep 17 00:00:00 2001
 From: Greg Kroah-Hartman <gregkh@suse.de>
 Date: Wed, 2 Nov 2011 14:04:11 -0700
 Subject: Revert "usb: musb: restore INDEX register in resume path"

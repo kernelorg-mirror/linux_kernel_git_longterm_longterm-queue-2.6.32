@@ -1,8 +1,7 @@
 From d198d499148a0c64a41b3aba9e7dd43772832b91 Mon Sep 17 00:00:00 2001
 From: Igor Mammedov <imammedo@redhat.com>
 Date: Thu, 1 Sep 2011 13:46:55 +0200
-Subject: xen: x86_32: do not enable iterrupts when returning from
- exception in interrupt context
+Subject: xen: x86_32: do not enable iterrupts when returning from exception in interrupt context
 
 From: Igor Mammedov <imammedo@redhat.com>
 

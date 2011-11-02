@@ -1,8 +1,7 @@
 From 5478755616ae2ef1ce144dded589b62b2a50d575 Mon Sep 17 00:00:00 2001
 From: Xiaotian Feng <dfeng@redhat.com>
 Date: Mon, 29 Nov 2010 10:03:55 +0100
-Subject: block: check for proper length of iov entries earlier in
- blk_rq_map_user_iov()
+Subject: block: check for proper length of iov entries earlier in blk_rq_map_user_iov()
 
 From: Xiaotian Feng <dfeng@redhat.com>
 
