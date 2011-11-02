@@ -1,0 +1,40 @@
+From florian@openwrt.org  Wed Nov  2 14:09:31 2011
+From: Florian Fainelli <florian@openwrt.org>
+Date: Mon, 17 Oct 2011 19:47:44 +0200
+Subject: watchdog: mtx1-wdt: fix build failure
+To: Wim Van Sebroeck <wim@iguana.be>, Greg KH <gregkh@suse.de>, linux-watchdog@vger.kernel.org
+Message-ID: <201110171947.44673.florian@openwrt.org>
+
+From: Florian Fainelli <florian@openwrt.org>
+
+Commit 6d86a0ee (watchdog: mtx1-wdt: request gpio before using it) was
+backported from upstream. The patch is using a gpiolib call which is only
+available in kernel 2.6.34+. Fix build by using the "old" gpiolib API
+instead.
+
+Signed-off-by: Florian Fainelli <florian@openwrt.org>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+
+---
+ drivers/watchdog/mtx-1_wdt.c |    5 +++--
+ 1 file changed, 3 insertions(+), 2 deletions(-)
+
+--- a/drivers/watchdog/mtx-1_wdt.c
++++ b/drivers/watchdog/mtx-1_wdt.c
+@@ -211,13 +211,14 @@ static int __devinit mtx1_wdt_probe(stru
+ 	int ret;
+ 
+ 	mtx1_wdt_device.gpio = pdev->resource[0].start;
+-	ret = gpio_request_one(mtx1_wdt_device.gpio,
+-				GPIOF_OUT_INIT_HIGH, "mtx1-wdt");
++	ret = gpio_request(mtx1_wdt_device.gpio, "mtx1-wdt");
+ 	if (ret < 0) {
+ 		dev_err(&pdev->dev, "failed to request gpio");
+ 		return ret;
+ 	}
+ 
++	gpio_direction_output(mtx1_wdt_device.gpio, 1);
++
+ 	spin_lock_init(&mtx1_wdt_device.lock);
+ 	init_completion(&mtx1_wdt_device.stop);
+ 	mtx1_wdt_device.queue = 0;

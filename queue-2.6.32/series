@@ -91,3 +91,8 @@ cfq-don-t-allow-queue-merges-for-queues-that-have-no-process-references.patch
 xen-timer-missing-irqf_no_suspend-in-timer-code-broke-suspend.patch
 kvm-x86-reset-tsc_timestamp-on-tsc-writes.patch
 genirq-add-irqf_resume_early-and-resume-such-irqs-earlier.patch
+revert-usb-musb-restore-index-register-in-resume-path.patch
+revert-mips-mtx-1-make-au1000_eth-probe-all-phy.patch
+watchdog-mtx1-wdt-fix-build-failure.patch
+kcore-fix-test-for-end-of-list.patch
+thinkpad-acpi-module-autoloading-for-newer-lenovo-thinkpads.patch
