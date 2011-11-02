@@ -90,3 +90,4 @@ cfq-iosched-get-rid-of-the-coop_preempt-flag.patch
 cfq-don-t-allow-queue-merges-for-queues-that-have-no-process-references.patch
 xen-timer-missing-irqf_no_suspend-in-timer-code-broke-suspend.patch
 kvm-x86-reset-tsc_timestamp-on-tsc-writes.patch
+genirq-add-irqf_resume_early-and-resume-such-irqs-earlier.patch
