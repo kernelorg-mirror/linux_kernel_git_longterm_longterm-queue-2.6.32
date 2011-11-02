@@ -81,3 +81,12 @@ carminefb-fix-module-parameters-permissions.patch
 uvcvideo-set-alternate-setting-0-on-resume-if-the-bus-has-been-reset.patch
 tuner_xc2028-allow-selection-of-the-frequency-adjustment-code-for-xc3028.patch
 plat-mxc-iomux-v3.h-implicitly-enable-pull-up-down-when-that-s-desired.patch
+um-fix-ubd-cow-size.patch
+cfq-calculate-the-seek_mean-per-cfq_queue-not-per-cfq_io_context.patch
+cfq-merge-cooperating-cfq_queues.patch
+cfq-change-the-meaning-of-the-cfqq_coop-flag.patch
+cfq-break-apart-merged-cfqqs-if-they-stop-cooperating.patch
+cfq-iosched-get-rid-of-the-coop_preempt-flag.patch
+cfq-don-t-allow-queue-merges-for-queues-that-have-no-process-references.patch
+xen-timer-missing-irqf_no_suspend-in-timer-code-broke-suspend.patch
+kvm-x86-reset-tsc_timestamp-on-tsc-writes.patch
