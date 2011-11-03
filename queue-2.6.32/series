@@ -106,3 +106,4 @@ nl80211-fix-overflow-in-ssid_len.patch
 net_sched-fix-qdisc_notify.patch
 ext4-fix-bug_on-in-ext4_ext_insert_extent.patch
 drivers-net-rionet.c-fix-ethernet-address-macros-for-le-platforms.patch
+ext2-ext3-ext4-don-t-inherit-append_fl-or-immutable_fl-for-new-inodes.patch
