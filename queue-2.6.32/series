@@ -104,3 +104,5 @@ vm-fix-vm_pgoff-wrap-in-upward-expansion.patch
 bluetooth-prevent-buffer-overflow-in-l2cap-config-request.patch
 nl80211-fix-overflow-in-ssid_len.patch
 net_sched-fix-qdisc_notify.patch
+ext4-fix-bug_on-in-ext4_ext_insert_extent.patch
+drivers-net-rionet.c-fix-ethernet-address-macros-for-le-platforms.patch
