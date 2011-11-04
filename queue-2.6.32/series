@@ -46,7 +46,6 @@ ahci-enable-sb600-64bit-dma-on-asus-m3a.patch
 hid-usbhid-add-support-for-sigma-micro-chip.patch
 hwmon-w83627ehf-properly-report-thermal-diode-sensors.patch
 x25-prevent-skb-overreads-when-checking-call-user-data.patch
-block-check-for-proper-length-of-iov-entries-earlier-in.patch
 staging-quatech_usb2-potential-lost-wakeup-scenario-in-tiocmiwait.patch
 usb-qcserial-add-device-id-for-hp-un2430-mobile-broadband-module.patch
 xhci-mem.c-check-for-ring-first_seg-null.patch
