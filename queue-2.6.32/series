@@ -3,3 +3,4 @@ make-scsi_free_queue-kill-pending-scsi-commands.patch
 nfs-sunrpc-don-t-use-a-credential-with-extra-groups.patch
 netlink-validate-nla_msecs-length.patch
 mtd-mtdchar-add-missing-initializer-on-raw-write.patch
+pm-suspend-off-by-one-in-pm_suspend.patch
