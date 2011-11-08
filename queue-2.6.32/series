@@ -1,0 +1,3 @@
+st-fix-race-in-st_scsi_execute_end.patch
+make-scsi_free_queue-kill-pending-scsi-commands.patch
+nfs-sunrpc-don-t-use-a-credential-with-extra-groups.patch
