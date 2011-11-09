@@ -1,0 +1,30 @@
+From cc2e66eaae667a0ca6e21308c77c8db6b853092e Mon Sep 17 00:00:00 2001
+From: Greg Kroah-Hartman <gregkh@suse.de>
+Date: Tue, 8 Nov 2011 15:42:21 -0800
+Subject: Revert "ASoC: wm8940: Properly set codec->dapm.bias_level"
+
+This reverts commit d85b1ce7fd0ecfdd43e8c3e67eb953900c209939.
+
+It breaks the build and probably shouldn't be in the 2.6.32 kernel
+
+Reported-by: Stefan Bader <stefan.bader@canonical.com>
+Cc: Chris Paulson-Ellis <chris@edesix.com>
+Cc: Axel Lin <axel.lin@gmail.com>
+Cc: Mark Brown <broonie@opensource.wolfsonmicro.com>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+
+---
+ sound/soc/codecs/wm8940.c |    2 --
+ 1 file changed, 2 deletions(-)
+
+--- a/sound/soc/codecs/wm8940.c
++++ b/sound/soc/codecs/wm8940.c
+@@ -473,8 +473,6 @@ static int wm8940_set_bias_level(struct
+ 		break;
+ 	}
+ 
+-	codec->dapm.bias_level = level;
+-
+ 	return ret;
+ }
+ 

@@ -1,3 +1,6 @@
+0001-Revert-genirq-Add-IRQF_RESUME_EARLY-and-resume-such-.patch
+0002-Revert-ASoC-wm8940-Properly-set-codec-dapm.bias_leve.patch
+0003-Revert-powerpc-mpic-Fix-problem-that-affinity-is-not.patch
 st-fix-race-in-st_scsi_execute_end.patch
 make-scsi_free_queue-kill-pending-scsi-commands.patch
 nfs-sunrpc-don-t-use-a-credential-with-extra-groups.patch
