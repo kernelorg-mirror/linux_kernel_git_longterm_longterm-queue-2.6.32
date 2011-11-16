@@ -6,3 +6,5 @@ mtd-mtdchar-add-missing-initializer-on-raw-write.patch
 pm-suspend-off-by-one-in-pm_suspend.patch
 hfs-add-sanity-check-for-file-name-length.patch
 kbuild-disable-wunused-but-set-variable-for-gcc-4.6.0.patch
+asoc-wm8940-properly-set-codec-dapm.bias_level.patch
+md-raid5-abort-any-pending-parity-operations-when-array-fails.patch
