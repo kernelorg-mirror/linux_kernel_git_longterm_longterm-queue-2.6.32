@@ -5,3 +5,4 @@ netlink-validate-nla_msecs-length.patch
 mtd-mtdchar-add-missing-initializer-on-raw-write.patch
 pm-suspend-off-by-one-in-pm_suspend.patch
 hfs-add-sanity-check-for-file-name-length.patch
+sparc-sigutil-include-linux-errno.h.patch

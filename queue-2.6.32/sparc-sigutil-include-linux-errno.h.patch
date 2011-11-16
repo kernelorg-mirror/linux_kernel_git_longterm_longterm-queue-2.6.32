@@ -1,0 +1,32 @@
+From ben@decadent.org.uk  Wed Nov 16 13:43:09 2011
+From: Ben Hutchings <ben@decadent.org.uk>
+Date: Sun, 13 Nov 2011 07:20:04 +0000
+Subject: [PATCH] sparc: sigutil: Include <linux/errno.h>
+To: David Miller <davem@davemloft.net>, stable@vger.kernel.org
+Cc: sparclinux@vger.kernel.org
+Message-ID: <1321168804.18929.277.camel@deadeye>
+
+
+This file introduced in 2.6.32.47 currently fails to compile:
+
+arch/sparc/kernel/sigutil_64.c: In function 'save_fpu_state':
+arch/sparc/kernel/sigutil_64.c:25: error: 'EFAULT' undeclared (first use in this function)
+
+Signed-off-by: Ben Hutchings <ben@decadent.org.uk>
+Acked-by: David Miller <davem@davemloft.net>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+
+---
+ arch/sparc/kernel/sigutil_64.c |    1 +
+ 1 file changed, 1 insertion(+)
+
+--- a/arch/sparc/kernel/sigutil_64.c
++++ b/arch/sparc/kernel/sigutil_64.c
+@@ -2,6 +2,7 @@
+ #include <linux/types.h>
+ #include <linux/thread_info.h>
+ #include <linux/uaccess.h>
++#include <linux/errno.h>
+ 
+ #include <asm/sigcontext.h>
+ #include <asm/fpumacro.h>
