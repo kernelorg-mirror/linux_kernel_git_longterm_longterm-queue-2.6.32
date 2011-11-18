@@ -1,0 +1,55 @@
+From dan.carpenter@oracle.com  Fri Nov 18 11:32:43 2011
+From: Dan Carpenter <dan.carpenter@oracle.com>
+Date: Tue, 15 Nov 2011 09:51:15 +0300
+Subject: drm/i915: Rephrase pwrite bounds checking to avoid any potential overflow
+To: stable@vger.kernel.org
+Cc: Greg Kroah-Hartman <greg@kroah.com>, Chris Wilson <chris@chris-wilson.co.uk>
+Message-ID: <20111115065114.GE30827@elgon.mountain>
+Content-Disposition: inline
+
+From: Chris Wilson <chris@chris-wilson.co.uk>
+
+commit 7dcd2499deab8f10011713c40bc2f309c9b65077 upstream
+
+... and do the same for pread.
+
+Signed-off-by: Chris Wilson <chris@chris-wilson.co.uk>
+Signed-off-by: Dan Carpenter <dan.carpenter@oracle.com>
+Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+
+---
+ drivers/gpu/drm/i915/i915_gem.c |   16 ++++------------
+ 1 file changed, 4 insertions(+), 12 deletions(-)
+
+--- a/drivers/gpu/drm/i915/i915_gem.c
++++ b/drivers/gpu/drm/i915/i915_gem.c
+@@ -482,12 +482,8 @@ i915_gem_pread_ioctl(struct drm_device *
+ 		return -EBADF;
+ 	obj_priv = obj->driver_private;
+ 
+-	/* Bounds check source.
+-	 *
+-	 * XXX: This could use review for overflow issues...
+-	 */
+-	if (args->offset > obj->size || args->size > obj->size ||
+-	    args->offset + args->size > obj->size) {
++	/* Bounds check source.  */
++	if (args->offset > obj->size || args->size > obj->size - args->offset) {
+ 		ret = -EINVAL;
+ 		goto err;
+ 	}
+@@ -960,12 +956,8 @@ i915_gem_pwrite_ioctl(struct drm_device
+ 		return -EBADF;
+ 	obj_priv = obj->driver_private;
+ 
+-	/* Bounds check destination.
+-	 *
+-	 * XXX: This could use review for overflow issues...
+-	 */
+-	if (args->offset > obj->size || args->size > obj->size ||
+-	    args->offset + args->size > obj->size) {
++	/* Bounds check destination. */
++	if (args->offset > obj->size || args->size > obj->size - args->offset) {
+ 		ret = -EINVAL;
+ 		goto err;
+ 	}

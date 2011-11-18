@@ -8,3 +8,9 @@ hfs-add-sanity-check-for-file-name-length.patch
 kbuild-disable-wunused-but-set-variable-for-gcc-4.6.0.patch
 asoc-wm8940-properly-set-codec-dapm.bias_level.patch
 md-raid5-abort-any-pending-parity-operations-when-array-fails.patch
+remove-the-old-v4l1-v4lgrab.c-file.patch
+revert-alsa-hda-fix-quirk-for-dell-inspiron-910.patch
+drm-i915-sanity-check-pread-pwrite.patch
+drm-i915-rephrase-pwrite-bounds-checking-to-avoid-any-potential-overflow.patch
+genirq-add-irqf_resume_early-and-resume-such-irqs-earlier.patch
+mm-avoid-null-pointer-access-in-vm_struct-via-proc-vmallocinfo.patch
