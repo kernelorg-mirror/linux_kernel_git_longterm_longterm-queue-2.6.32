@@ -15,3 +15,11 @@ drm-i915-rephrase-pwrite-bounds-checking-to-avoid-any-potential-overflow.patch
 genirq-add-irqf_resume_early-and-resume-such-irqs-earlier.patch
 mm-avoid-null-pointer-access-in-vm_struct-via-proc-vmallocinfo.patch
 ipv6-udp-fix-the-wrong-headroom-check.patch
+kbuild-fix-passing-wno-options-to-gcc-4.4.patch
+usb-serial-pl2303-rm-duplicate-id.patch
+usb-fix-corruption-issue-in-usb-ftdi-driver-ftdi_sio.c.patch
+usb-storage-accept-8020i-protocol-commands-longer-than-12-bytes.patch
+usb-add-quirk-for-logitech-c600-web-cam.patch
+usb-quirks-adding-more-quirky-webcams-to-avoid-squeaky-audio.patch
+tty-make-tiocgicount-a-handler.patch
+tty-icount-changeover-for-other-main-devices.patch
