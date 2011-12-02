@@ -1,3 +1,12 @@
 i2c-algo-bit-generate-correct-i2c-address-sequence-for-10-bit-target.patch
 ecryptfs-extend-array-bounds-for-all-filename-chars.patch
 pci-hotplug-shpchp-don-t-blindly-claim-non-amd-0x7450-device-ids.patch
+arm-7161-1-errata-no-automatic-store-buffer-drain.patch
+alsa-lx6464es-fix-device-communication-via-command-bus.patch
+sunrpc-ensure-we-return-eagain-in-xs_nospace-if-congestion-is-cleared.patch
+timekeeping-add-arch_offset-hook-to-ktime_get-functions.patch
+p54spi-add-missing-spin_lock_init.patch
+p54spi-fix-workqueue-deadlock.patch
+rt2x00-handle-spurious-pci-interrupts.patch
+nl80211-fix-mac-address-validation.patch
+gro-reset-vlan_tci-on-reuse.patch
