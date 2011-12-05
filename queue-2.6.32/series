@@ -9,3 +9,13 @@ p54spi-add-missing-spin_lock_init.patch
 p54spi-fix-workqueue-deadlock.patch
 nl80211-fix-mac-address-validation.patch
 gro-reset-vlan_tci-on-reuse.patch
+staging-usbip-bugfix-for-deadlock.patch
+staging-comedi-fix-oops-for-usb-daq-devices.patch
+staging-comedi-fix-signal-handling-in-read-and-write.patch
+usb-whci-hcd-fix-endian-conversion-in-qset_clear.patch
+usb-ftdi_sio-add-pid-for-propox-ispcable-iii.patch
+usb-option-add-simcom-sim5218.patch
+usb-usb-storage-unusual_devs-entry-for-kingston-dt-101-g2.patch
+scsi-scsi_lib-fix-potential-null-dereference.patch
+scsi-silencing-killing-requests-for-dead-queue.patch
+cifs-fix-cifs-stable-patch-cifs-fix-oplock-break-handling-try-2.patch.patch
