@@ -7,6 +7,5 @@ sunrpc-ensure-we-return-eagain-in-xs_nospace-if-congestion-is-cleared.patch
 timekeeping-add-arch_offset-hook-to-ktime_get-functions.patch
 p54spi-add-missing-spin_lock_init.patch
 p54spi-fix-workqueue-deadlock.patch
-rt2x00-handle-spurious-pci-interrupts.patch
 nl80211-fix-mac-address-validation.patch
 gro-reset-vlan_tci-on-reuse.patch
