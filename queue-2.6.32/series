@@ -19,3 +19,7 @@ usb-usb-storage-unusual_devs-entry-for-kingston-dt-101-g2.patch
 scsi-scsi_lib-fix-potential-null-dereference.patch
 scsi-silencing-killing-requests-for-dead-queue.patch
 cifs-fix-cifs-stable-patch-cifs-fix-oplock-break-handling-try-2.patch.patch
+sched-x86-avoid-unnecessary-overflow-in-sched_clock.patch
+x86-mpparse-account-for-bus-types-other-than-isa-and-pci.patch
+oprofile-x86-fix-crash-when-unloading-module-nmi-timer-mode.patch
+genirq-fix-race-condition-when-stopping-the-irq-thread.patch
