@@ -23,3 +23,5 @@ sched-x86-avoid-unnecessary-overflow-in-sched_clock.patch
 x86-mpparse-account-for-bus-types-other-than-isa-and-pci.patch
 oprofile-x86-fix-crash-when-unloading-module-nmi-timer-mode.patch
 genirq-fix-race-condition-when-stopping-the-irq-thread.patch
+tick-broadcast-stop-active-broadcast-device-when-replacing-it.patch
+clockevents-set-noop-handler-in-clockevents_exchange_device.patch
