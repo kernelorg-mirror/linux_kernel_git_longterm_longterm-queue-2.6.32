@@ -1,0 +1,7 @@
+alsa-sis7019-give-slow-codecs-more-time-to-reset.patch
+alsa-hda-realtek-fix-oops-in-alc_mux_select.patch
+arm-davinci-dm646x-evm-wrong-register-used-in-setup_vpif_input_channel_mode.patch
+oprofile-free-potentially-owned-tasks-in-case-of-errors.patch
+oprofile-fix-locking-dependency-in-sync_start.patch
+percpu-fix-chunk-range-calculation.patch
+xfrm-fix-key-lengths-for-rfc3686-ctr-aes.patch
