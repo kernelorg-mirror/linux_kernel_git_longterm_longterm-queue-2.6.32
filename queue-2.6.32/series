@@ -5,3 +5,8 @@ oprofile-free-potentially-owned-tasks-in-case-of-errors.patch
 oprofile-fix-locking-dependency-in-sync_start.patch
 percpu-fix-chunk-range-calculation.patch
 xfrm-fix-key-lengths-for-rfc3686-ctr-aes.patch
+linux-log2.h-fix-rounddown_pow_of_two-1.patch
+jbd-jbd2-validate-sb-s_first-in-journal_get_superblock.patch
+make-taskstats-require-root-access.patch
+crypto-ghash-avoid-null-pointer-dereference-if-no-key-is-set.patch
+hfs-fix-hfs_find_init-sb-ext_tree-null-ptr-oops.patch
