@@ -8,8 +8,8 @@ xfrm-fix-key-lengths-for-rfc3686-ctr-aes.patch
 linux-log2.h-fix-rounddown_pow_of_two-1.patch
 jbd-jbd2-validate-sb-s_first-in-journal_get_superblock.patch
 make-taskstats-require-root-access.patch
-crypto-ghash-avoid-null-pointer-dereference-if-no-key-is-set.patch
 hfs-fix-hfs_find_init-sb-ext_tree-null-ptr-oops.patch
 export-__get_user_pages_fast-function.patch
 oprofile-x86-fix-nmi-unsafe-callgraph-support.patch
 oprofile-x86-fix-crash-when-unloading-module-timer-mode.patch
+ext4-avoid-hangs-in-ext4_da_should_update_i_disksize.patch

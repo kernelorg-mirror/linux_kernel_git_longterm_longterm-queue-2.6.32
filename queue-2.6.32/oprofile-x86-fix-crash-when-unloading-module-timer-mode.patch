@@ -6,6 +6,10 @@ To: Greg KH <greg@kroah.com>
 Cc: <stable@vger.kernel.org>, oprofile-list <oprofile-list@lists.sourceforge.net>
 Message-ID: <1323733236-1402-4-git-send-email-robert.richter@amd.com>
 
+From: Robert Richter <robert.richter@amd.com>
+
+Based on 97f7f81 oprofile, x86: Fix crash when unloading module (nmi timer
+mode) upstream.
 
 Fix for stable kernels v2.6.28.y to v2.6.34.y. This patch is for .32.
 
