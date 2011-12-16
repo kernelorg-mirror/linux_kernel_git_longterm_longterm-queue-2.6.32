@@ -13,3 +13,4 @@ export-__get_user_pages_fast-function.patch
 oprofile-x86-fix-nmi-unsafe-callgraph-support.patch
 oprofile-x86-fix-crash-when-unloading-module-timer-mode.patch
 ext4-avoid-hangs-in-ext4_da_should_update_i_disksize.patch
+usb-cdc-acm-add-ids-for-motorola-h24-hspa-usb-module.patch
