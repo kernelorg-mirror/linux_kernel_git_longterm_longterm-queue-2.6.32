@@ -1,1 +1,3 @@
 cfq-iosched-fix-cfq_cic_link-race-confition.patch
+scsi-mpt2sas-_scsih_smart_predicted_fault-uses-gfp_kernel-in-interrupt-context.patch
+mxc-pwm-should-active-during-doze-wait-dbg-mode.patch
