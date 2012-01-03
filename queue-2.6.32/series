@@ -2,3 +2,4 @@ cfq-iosched-fix-cfq_cic_link-race-confition.patch
 scsi-mpt2sas-_scsih_smart_predicted_fault-uses-gfp_kernel-in-interrupt-context.patch
 mxc-pwm-should-active-during-doze-wait-dbg-mode.patch
 vfs-__read_cache_page-should-use-gfp-argument-rather-than-gfp_kernel.patch
+revert-clockevents-set-noop-handler-in-clockevents_exchange_device.patch
