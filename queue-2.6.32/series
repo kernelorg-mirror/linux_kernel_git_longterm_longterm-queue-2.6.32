@@ -5,3 +5,5 @@ vfs-__read_cache_page-should-use-gfp-argument-rather-than-gfp_kernel.patch
 arm-imx-fix-pwm-period-value.patch
 arm-7220-1-mmc-mmci-fixup-error-handling-for-dma.patch
 watchdog-hpwdt-changes-to-handle-nx-secure-bit-in-32bit-path.patch
+hung_task-fix-false-positive-during-vfork.patch
+ath9k-fix-kernel-panic-in-ar2427-in-ap-mode.patch
