@@ -3,3 +3,9 @@ documentation-update-stable-address.patch
 firmware-fix-an-oops-on-reading-fw_priv-fw-in-sysfs-loading-file.patch
 offb-fix-setting-of-the-pseudo-palette-for-8bpp.patch
 offb-fix-bug-in-calculating-requested-vram-size.patch
+asix-new-device-id.patch
+reiserfs-fix-quota-mount-option-parsing.patch
+reiserfs-force-inode-evictions-before-umount-to-avoid-crash.patch
+usb-update-documentation-for-usbmon.patch
+drivers-usb-class-cdc-acm.c-clear-dangling-pointer.patch
+usb-isight-fix-kernel-bug-when-loading-firmware.patch
