@@ -15,3 +15,4 @@ usb-omninet-fix-write_room.patch
 usb-add-usb-id-for-multiplex-rc-serial-adapter-to-cp210x.c.patch
 asix-fix-infinite-loop-in-rx_fixup.patch
 pm-sleep-fix-race-between-cpu-hotplug-and-freezer.patch
+scsi-scsi_dh-check-queuedata-pointer-before-proceeding-further.patch
