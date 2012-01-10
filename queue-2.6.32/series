@@ -9,3 +9,8 @@ reiserfs-force-inode-evictions-before-umount-to-avoid-crash.patch
 usb-update-documentation-for-usbmon.patch
 drivers-usb-class-cdc-acm.c-clear-dangling-pointer.patch
 usb-isight-fix-kernel-bug-when-loading-firmware.patch
+usb-usb-storage-doesn-t-support-dynamic-id-currently-the-patch-disables-the-feature-to-fix-an-oops.patch
+usb-add-quirk-for-another-camera.patch
+usb-omninet-fix-write_room.patch
+usb-add-usb-id-for-multiplex-rc-serial-adapter-to-cp210x.c.patch
+asix-fix-infinite-loop-in-rx_fixup.patch
