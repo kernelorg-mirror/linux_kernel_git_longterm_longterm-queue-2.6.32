@@ -2,3 +2,11 @@ ext4-fix-undefined-behavior-in-ext4_fill_flex_info.patch
 alsa-snd-usb-us122l-delete-calls-to-preempt_disable.patch
 alsa-ice1724-check-for-ac97-to-avoid-kernel-oops.patch
 alsa-hda-return-the-error-from-get_wcaps_type-for-invalid-nids.patch
+hid-bump-maximum-global-item-tag-report-size-to-96-bytes.patch
+ubi-fix-use-after-free-on-error-path.patch
+pci-fix-pci_exp_type_rc_ec-value.patch
+pci-msi-disable-msi-interrupts-when-we-initialize-a-pci-device.patch
+xen-xenbus-reject-replies-with-payload-xenstore_payload_max.patch
+ima-free-duplicate-measurement-memory.patch
+pnp-work-around-dell-1536-1546-bios-mmconfig-bug-that-breaks-usb.patch
+x86-fix-mmap-random-address-range.patch
