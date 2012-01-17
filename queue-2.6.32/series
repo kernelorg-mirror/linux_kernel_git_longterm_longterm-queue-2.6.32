@@ -16,3 +16,7 @@ v4l-dvb-v4l2-ioctl-integer-overflow-in-video_usercopy.patch
 svcrpc-fix-double-free-on-shutdown-of-nfsd-after-changing-pool-mode.patch
 svcrpc-destroy-server-sockets-all-at-once.patch
 nfsd-fix-oops-when-parsing-a-0-length-export.patch
+usb-cdc-wdm-fix-misuse-of-logical-operation-in-place-of-bitop.patch
+fix-cputime-overflow-in-uptime_proc_show.patch
+usb-fix-bad-dma-problem-on-wdm-device-disconnect.patch
+block-add-and-use-scsi_blk_cmd_ioctl.patch
