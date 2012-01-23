@@ -23,3 +23,5 @@ block-add-and-use-scsi_blk_cmd_ioctl.patch
 kernel.h-add-printk_ratelimited-and-pr_-level-_rl.patch
 alsa-hda-fix-internal-microphone-on-dell-studio-16-xps-1645.patch
 sym53c8xx-fix-null-pointer-dereference-in-slave_destroy.patch
+score-fix-off-by-one-index-into-syscall-table.patch
+kprobes-initialize-before-using-a-hlist.patch
