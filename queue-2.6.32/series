@@ -5,6 +5,5 @@ drm-fix-authentication-kernel-crash.patch
 crypto-sha512-make-it-work-undo-percpu-message-schedule.patch
 crypto-sha512-reduce-stack-usage-to-safe-number.patch
 revert-arm-7220-1-mmc-mmci-fixup-error-handling-for-dma.patch
-tpm_tis-add-delay-after-aborting-command.patch
 block-fail-scsi-passthrough-ioctls-on-partition-devices.patch
 dm-do-not-forward-ioctls-from-logical-volumes-to-the-underlying-device.patch
