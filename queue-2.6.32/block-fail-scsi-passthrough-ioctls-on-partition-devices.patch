@@ -11,6 +11,9 @@ From: Paolo Bonzini <pbonzini@redhat.com>
 
 commit 0bfc96cb77224736dfa35c3c555d37b3646ef35e upstream.
 
+[ Changes with respect to 3.3: return -ENOTTY from scsi_verify_blk_ioctl
+  and -ENOIOCTLCMD from sd_compat_ioctl. ]
+
 Linux allows executing the SG_IO ioctl on a partition or LVM volume, and
 will pass the command to the underlying block device.  This is
 well-known, but it is also a large security problem when (via Unix
@@ -138,7 +141,7 @@ Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
 +
 +	ret = scsi_verify_blk_ioctl(bdev, cmd);
 +	if (ret < 0)
-+		return ret;
++		return -ENOIOCTLCMD;
  
  	/*
  	 * If we are in the middle of error recovery, don't let anyone
