@@ -7,3 +7,8 @@ crypto-sha512-reduce-stack-usage-to-safe-number.patch
 revert-arm-7220-1-mmc-mmci-fixup-error-handling-for-dma.patch
 block-fail-scsi-passthrough-ioctls-on-partition-devices.patch
 dm-do-not-forward-ioctls-from-logical-volumes-to-the-underlying-device.patch
+usb-ftdi_sio-fix-tiocsserial-baud_base-handling.patch
+usb-ftdi_sio-add-pid-for-ti-xds100v2-beaglebone-a3.patch
+usb-serial-ftdi-additional-ids.patch
+usb-ftdi_sio-add-more-identifiers.patch
+usb-cdc-wdm-updating-desc-length-must-be-protected-by-spin_lock.patch
