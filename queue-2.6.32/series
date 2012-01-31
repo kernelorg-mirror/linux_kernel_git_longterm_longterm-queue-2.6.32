@@ -16,3 +16,5 @@ usb-io_ti-make-edge_remove_sysfs_attrs-the-port_remove-method.patch
 usb-usbsevseg-fix-max-length.patch
 hwmon-f71805f-fix-clamping-of-temperature-limits.patch
 hwmon-sht15-fix-bad-error-code.patch
+usb-serial-cp210x-added-usb-id-for-the-link-instruments-mso-19.patch
+usb-cp210x-do-not-map-baud-rates-to-b0.patch
