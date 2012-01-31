@@ -14,3 +14,4 @@ usb-ftdi_sio-add-more-identifiers.patch
 usb-cdc-wdm-updating-desc-length-must-be-protected-by-spin_lock.patch
 usb-io_ti-make-edge_remove_sysfs_attrs-the-port_remove-method.patch
 usb-usbsevseg-fix-max-length.patch
+hwmon-f71805f-fix-clamping-of-temperature-limits.patch
