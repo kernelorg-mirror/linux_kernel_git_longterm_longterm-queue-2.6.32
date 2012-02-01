@@ -22,7 +22,7 @@ commit c8ebae37 ("ARM: mmci: add dmaengine-based DMA support"), not
 present on 2.6.32.
 
 Signed-off-by: Herton Ronaldo Krzesinski <herton.krzesinski@canonical.com>
-Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+Signed-off-by: Greg Kroah-Hartman <gregkh@linuxfoundation.org>
 
 ---
  drivers/mmc/host/mmci.c |    6 +-----

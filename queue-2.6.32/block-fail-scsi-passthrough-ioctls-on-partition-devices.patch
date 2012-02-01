@@ -48,7 +48,7 @@ Signed-off-by: Linus Torvalds <torvalds@linux-foundation.org>
 [bwh: Backport to 2.6.32 - ENOIOCTLCMD does not get converted to
  ENOTTY, so we must return ENOTTY directly]
 Signed-off-by: Ben Hutchings <ben@decadent.org.uk>
-Signed-off-by: Greg Kroah-Hartman <gregkh@suse.de>
+Signed-off-by: Greg Kroah-Hartman <gregkh@linuxfoundation.org>
 
 ---
  block/scsi_ioctl.c     |   45 +++++++++++++++++++++++++++++++++++++++++++++
