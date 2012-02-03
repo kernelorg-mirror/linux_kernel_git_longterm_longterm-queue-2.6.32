@@ -18,19 +18,21 @@ Signed-off-by: Johan Hovold <jhovold@gmail.com>
 Tested-by: Roland Ramthun <mail@roland-ramthun.de>
 Signed-off-by: Greg Kroah-Hartman <gregkh@linuxfoundation.org>
 
-diff --git a/drivers/usb/serial/ftdi_sio.c b/drivers/usb/serial/ftdi_sio.c
-index ff5a8e1..7dbdf1e 100644
+---
+ drivers/usb/serial/ftdi_sio.c |    7 +++++--
+ 1 file changed, 5 insertions(+), 2 deletions(-)
+
 --- a/drivers/usb/serial/ftdi_sio.c
 +++ b/drivers/usb/serial/ftdi_sio.c
-@@ -1823,6 +1823,7 @@ static int ftdi_sio_port_remove(struct usb_serial_port *port)
+@@ -1868,6 +1868,7 @@ static int ftdi_submit_read_urb(struct u
  
  static int ftdi_open(struct tty_struct *tty, struct usb_serial_port *port)
- {
+ { /* ftdi_open */
 +	struct ktermios dummy;
  	struct usb_device *dev = port->serial->dev;
  	struct ftdi_private *priv = usb_get_serial_port_data(port);
- 	int result;
-@@ -1841,8 +1842,10 @@ static int ftdi_open(struct tty_struct *tty, struct usb_serial_port *port)
+ 	unsigned long flags;
+@@ -1895,8 +1896,10 @@ static int ftdi_open(struct tty_struct *
  	   This is same behaviour as serial.c/rs_open() - Kuba */
  
  	/* ftdi_set_termios  will send usb control messages */
@@ -41,5 +43,5 @@ index ff5a8e1..7dbdf1e 100644
 +		ftdi_set_termios(tty, port, &dummy);
 +	}
  
- 	/* Start reading from the device */
- 	result = usb_serial_generic_open(tty, port);
+ 	/* Not throttled */
+ 	spin_lock_irqsave(&port->lock, flags);
