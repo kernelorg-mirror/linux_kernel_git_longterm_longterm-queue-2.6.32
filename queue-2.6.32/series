@@ -8,3 +8,4 @@ nfsv4-fix-open-recovery.patch
 rpc-client-can-not-deal-with-enosock-so-translate-it-into-enoconn.patch
 udf-mark-lvid-buffer-as-uptodate-before-marking-it-dirty.patch
 drm-i915-fix-tv-out-refresh-rate.patch
+ecryptfs-infinite-loop-due-to-overflow-in-ecryptfs_write.patch
