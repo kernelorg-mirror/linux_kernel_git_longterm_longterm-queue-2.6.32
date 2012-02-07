@@ -7,3 +7,4 @@ nfsv4-handle-nfs4err_grace-when-recovering-an-expired-lease.patch
 nfsv4-fix-open-recovery.patch
 rpc-client-can-not-deal-with-enosock-so-translate-it-into-enoconn.patch
 udf-mark-lvid-buffer-as-uptodate-before-marking-it-dirty.patch
+drm-i915-fix-tv-out-refresh-rate.patch
