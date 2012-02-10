@@ -17,3 +17,5 @@ usb-gadget-zero-fix-bug-in-loopback-autoresume-handling.patch
 usb-skip-pci-usb-quirk-handling-for-netlogic-xlp.patch
 usb-usbserial-add-new-pid-number-0xa951-to-the-ftdi-driver.patch
 mmc-cb710-core-add-missing-spin_lock_init-for-irq_lock-of-struct-cb710_chip.patch
+net-fix-sk_forward_alloc-corruptions.patch
+net-sock_queue_err_skb-dont-mess-with-sk_forward_alloc.patch
