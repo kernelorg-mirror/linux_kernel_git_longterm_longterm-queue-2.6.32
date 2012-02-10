@@ -10,3 +10,10 @@ udf-mark-lvid-buffer-as-uptodate-before-marking-it-dirty.patch
 drm-i915-fix-tv-out-refresh-rate.patch
 ecryptfs-infinite-loop-due-to-overflow-in-ecryptfs_write.patch
 atmel_lcdfb-fix-usage-of-contrast_ctr-in-suspend-resume.patch
+staging-asus_oled-fix-image-processing.patch
+staging-android-binder-don-t-call-dump_stack-in-binder_vma_open.patch
+staging-android-binder-fix-crashes-when-sharing-a-binder-file-between-processes.patch
+usb-gadget-zero-fix-bug-in-loopback-autoresume-handling.patch
+usb-skip-pci-usb-quirk-handling-for-netlogic-xlp.patch
+usb-usbserial-add-new-pid-number-0xa951-to-the-ftdi-driver.patch
+mmc-cb710-core-add-missing-spin_lock_init-for-irq_lock-of-struct-cb710_chip.patch
