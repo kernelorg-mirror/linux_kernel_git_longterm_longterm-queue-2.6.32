@@ -8,3 +8,6 @@ printk_ratelimited-fix-uninitialized-spinlock.patch
 hwmon-f75375s-fix-automatic-pwm-mode-setting-for-f75373-f75375.patch
 crypto-sha512-use-binary-and-instead-of-modulus.patch
 crypto-sha512-avoid-stack-bloat-on-i386.patch
+ecryptfs-remove-mmap-from-directory-operations.patch
+ban-ecryptfs-over-ecryptfs.patch
+add-mount-option-to-check-uid-of-device-being-mounted-expect-uid-cve-2011-1833.patch
