@@ -11,3 +11,7 @@ crypto-sha512-avoid-stack-bloat-on-i386.patch
 ecryptfs-remove-mmap-from-directory-operations.patch
 ban-ecryptfs-over-ecryptfs.patch
 add-mount-option-to-check-uid-of-device-being-mounted-expect-uid-cve-2011-1833.patch
+crypto-sha512-use-standard-ror64.patch
+drm-radeon-kms-fix-msi-re-arm-on-rv370.patch
+ecryptfs-read-on-a-directory-should-return-eisdir-if-not-supported.patch
+scsi-3w-9xxx-fix-bug-in-sgl-loading.patch
