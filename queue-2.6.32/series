@@ -15,3 +15,5 @@ crypto-sha512-use-standard-ror64.patch
 drm-radeon-kms-fix-msi-re-arm-on-rv370.patch
 ecryptfs-read-on-a-directory-should-return-eisdir-if-not-supported.patch
 scsi-3w-9xxx-fix-bug-in-sgl-loading.patch
+arm-7321-1-cache-v7-disable-preemption-when-reading-ccsidr.patch
+arm-7325-1-fix-v7-boot-with-lockdep-enabled.patch
