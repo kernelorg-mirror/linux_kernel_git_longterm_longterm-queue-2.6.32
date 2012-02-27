@@ -20,3 +20,4 @@ arm-7325-1-fix-v7-boot-with-lockdep-enabled.patch
 usb-added-kamstrup-vid-pids-to-cp210x-serial-driver.patch
 usb-fix-handoff-when-bios-disables-host-pci-device.patch
 xhci-fix-encoding-for-hs-bulk-control-nak-rate.patch
+hdpvr-fix-race-conditon-during-start-of-streaming.patch
