@@ -21,3 +21,7 @@ usb-added-kamstrup-vid-pids-to-cp210x-serial-driver.patch
 usb-fix-handoff-when-bios-disables-host-pci-device.patch
 xhci-fix-encoding-for-hs-bulk-control-nak-rate.patch
 hdpvr-fix-race-conditon-during-start-of-streaming.patch
+ecryptfs-use-notify_change-for-truncating-lower-inodes.patch
+ecryptfs-remove-extra-d_delete-in-ecryptfs_rmdir.patch
+ecryptfs-clear-i_nlink-in-rmdir.patch
+cdrom-use-copy_to_user-without-the-underscores.patch
