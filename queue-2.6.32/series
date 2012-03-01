@@ -28,3 +28,7 @@ cdrom-use-copy_to_user-without-the-underscores.patch
 autofs-work-around-unhappy-compat-problem-on-x86-64.patch
 fix-autofs-compile-without-config_compat.patch
 compat-fix-compile-breakage-on-s390.patch
+pm-print-a-warning-if-firmware-is-requested-when-tasks.patch
+firmware-loader-allow-builtin-firmware-load-even-if-usermodehelper-is-disabled.patch
+pm-sleep-fix-freezer-failures-due-to-racy-usermodehelper_is_disabled.patch
+pm-sleep-fix-read_unlock_usermodehelper-call.patch
