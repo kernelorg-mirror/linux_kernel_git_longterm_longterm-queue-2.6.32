@@ -25,3 +25,6 @@ ecryptfs-use-notify_change-for-truncating-lower-inodes.patch
 ecryptfs-remove-extra-d_delete-in-ecryptfs_rmdir.patch
 ecryptfs-clear-i_nlink-in-rmdir.patch
 cdrom-use-copy_to_user-without-the-underscores.patch
+autofs-work-around-unhappy-compat-problem-on-x86-64.patch
+fix-autofs-compile-without-config_compat.patch
+compat-fix-compile-breakage-on-s390.patch
